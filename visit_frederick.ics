@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Visit Frederick Events
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventmerry26brightholidaylightsexperience22605-20251128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20251128
 DTEND;VALUE=DATE:20270104
 SUMMARY:Merry & Bright Holiday Lights Experience
@@ -15,7 +15,7 @@ URL:https://www.visitfrederick.org/event/merry-%26-bright-holiday-lights-experie
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventechoesofvalor26290-20261106@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261130
 SUMMARY:Echoes of Valor
@@ -23,8 +23,17 @@ DESCRIPTION:A juried exhibition highlighting creative work by veterans\, active-
 URL:https://www.visitfrederick.org/event/echoes-of-valor/26290/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcarveandprintworkshop26363-20261115@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261130
+SUMMARY:Carve and Print Workshop
+DESCRIPTION:We will be carving and printing our own 4x6” design into rubber. This is great for beginners and advanced printmakers. The cost covers all the supplies needed to make and print- the carving tools\, ink\, blocks\, paper\, and everything extra. You get to take your block and prints home with you. Carving tools are not to keep. Ages 15+
+URL:https://www.visitfrederick.org/event/carve-and-print-workshop/26363/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventmarylandchristmasshow9126-20261120@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261130
 SUMMARY:Maryland Christmas Show
@@ -33,7 +42,7 @@ URL:https://www.visitfrederick.org/event/maryland-christmas-show/9126/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgaverfarmschristmasseason26426-20261121@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261224
 SUMMARY:Gaver Farm's Christmas Season
@@ -41,35 +50,8 @@ DESCRIPTION:Christmas Tree Cutting: huge selection of gorgeous Douglas Fir\, Can
 URL:https://www.visitfrederick.org/event/gaver-farms-christmas-season/26426/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:2026 Exhibits at Museum of Frederick County History
-DESCRIPTION:Take a deep dive into various topics that have defined Frederick's history\, as we celebrate America's 250th anniversary and our County's role in the Revolution. Featuring brand new exhibits: Cultivating Independence: Frederick in the Revolution Witnessing Revolution All Saints Street: Avenue to the History of Frederick and Its African American Community Growing Gold: A History of Frederick’s Goldfish Industry And returning favorites: Etchison Connections Timeless Toys 24 E Church Street Decorative Arts See our all new and renovated exhibits\, March 7\,2026 through December 12\, 2026. Buy tickets here.
-URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-county-history/24908/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventbrunswicklive24583-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Brunswick Live!
-DESCRIPTION:Brunswick Live! Happening on the last Friday of every month\, Brunswick Live! brings downtown to life with extended shop hours\, live music\, and special events. Mark your calendars and stay tuned for participating businesses and event details!
-URL:https://www.visitfrederick.org/event/brunswick-live!/24583/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Christmas on Carroll at True Standard Distilling
-DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experience our festive decor\, soak up the Christmas vibes\, and sip on our delicious Dangerous Summer holiday cocktails!
-URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfacswinterartistmarket26375-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261129
 SUMMARY:FAC's Winter Artist Market
@@ -77,80 +59,8 @@ DESCRIPTION:Celebrate the holiday season at the Frederick Arts Council Winter Ar
 URL:https://www.visitfrederick.org/event/facs-winter-artist-market/26375/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcardfest26388-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Frederick Card Fest
-DESCRIPTION:Get ready for Frederick Card Fest\, a brand-new sports card and memorabilia experience coming to Frederick! The Performance Center at Frederick Keys is partnering with Frederick Vintage Fest and Sweet Hit Cards to bring the first event of its kind to Frederick\, MD - and General Admission is FREE! Explore a massive marketplace featuring 100+ tables packed with sports cards\, memorabilia\, collectibles\, vintage finds\, and more. 100+ Sports Card & Memorabilia Tables Vintage Cards & Collectibles Sports Memorabilia Vintage VIP Hour Free General Admission Vendors from Frederick & Beyond With more than 100 tables under one roof\, Frederick Card Fest is the perfect place to spend Black Friday - whether you're hunting for that one card you've been searching for or just looking to see what you can find.
-URL:https://www.visitfrederick.org/event/frederick-card-fest/26388/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrostyfriday17366-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Frosty Friday
-DESCRIPTION:Kick off your holiday season with all day shopping in Downtown Frederick! Parking is FREE\, shops open early and stay open late\, and Downtown Frederick is filled with holiday cheer and decoration. Schedule of Events: Early Bird Bag Giveaway 9AM | 30 N Market St Be one of the first 100 shoppers to score a free holiday goodie bag packed with deals and gifts from local businesses. Available while supplies last\, so come early! Live Holiday Music 9AM – 9PM | Various Locations Enjoy festive live music and carolers all day long as local musicians perform throughout Downtown Frederick. Stroll the streets and let the sounds of the season set the mood. Snowflake Tree: Shop Local 11AM – 5PM | 30 N Market St Shop small and get rewarded! Make two purchases from local businesses totaling $100 or more\, then pick a free present from the Snowflake Tree. Available while supplies last. Photos with Santa 12PM – 3PM | Shab Row Bring the family for a free holiday photo with Santa and share your wish list with the big guy himself. Capture a festive memory you’ll treasure for years to come. Marshmallow Roasting Stations 4PM – 9PM Between shops\, warm up at one of the marshmallow roasting stations in Downtown Frederick. Toast a marshmallow over the open fire\, enjoy a quick winter treat\, and head back out ready to finish your shopping list. Trellis – Boy Scouts | Carroll Creek Park | 4PM – 9PM County Permit Bldg | 30 N Market St | 4PM – 8PM Velvet Lounge | 203 N Market | 4PM – 8PM The Banyan | 216 E Patrick St | 4PM – 8PM Fire Station | 79 S Market St | TBD Holiday Cocktail Kickoff 7PM – 9PM | Participating Locations Sip your way through downtown with $5 festive holiday cocktails at participating bars and restaurants. The full list of locations will be announced soon\, so be sure to check back.
-URL:https://www.visitfrederick.org/event/frosty-friday/17366/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrostyfridaylivemusicwithcrashthelimo26283-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Frosty Friday Live Music with Crash the Limo
-DESCRIPTION:CRASH THE LIMO IS CRASHING INTO JOJO’S! This Frosty Friday\, there's going to be one heck of a crash in Downtown Frederick! CRASH THE LIMO is crashing into JoJo’s Restaurant & Tap House and taking over the Delirium Stage for a night of high-energy live music and post-Thanksgiving partying! Forget the leftovers\, round up your friends\, and get ready to kick off the holiday season with a BANG! The limo's wrecked\, but the party's just getting started! Great Music. Great Beer. Great Times.
-URL:https://www.visitfrederick.org/event/frosty-friday-live-music-with-crash-the-limo/26283/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventghosttoursofhistoricfrederick25003-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Ghost Tours of Historic Frederick
-DESCRIPTION:Take a Remarkable Journey through Frederick’s Gruesome and Bloody Past. Nearly 300 Years of War\, Executions and Revenge. True Documented Stories of the “Paranormal” with \\
-URL:https://www.visitfrederick.org/event/ghost-tours-of-historic-frederick/25003/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventguidedexhibittours25817-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Guided Exhibit Tours
-DESCRIPTION:Experience the Museum of Frederick County History through a guided tour. Join the staff and volunteers who curated our 2026 exhibits as they explore our various galleries. Each tour is a unique experience based on the interests of the group and what special things staff wants to highlight that week. Descriptions of each week's tour can be found on the Heritage Frederick website\, which includes accessibility notes. Tours are included with admission!
-URL:https://www.visitfrederick.org/event/guided-exhibit-tours/25817/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventheritagefredericksfrostyfriday22641-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Heritage Frederick's Frosty Friday
-DESCRIPTION:Join us the day after Thanksgiving for FREE children’s activities! Sip on a warm beverage while you play games in our garden or peruse our exhibits. The Museum will be decked out for the holidays!
-URL:https://www.visitfrederick.org/event/heritage-fredericks-frosty-friday/22641/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventpopupartistsatthegiftgallery3aclusteredspiresquiltguild26299-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Pop-Up Artists at the Gift Gallery: Clustered Spires Quilt Guild
-DESCRIPTION:Shop small this season and support local artists! Meet members of the Clustered Spires Quilt Guild\, who will be showcasing handmade quilted gifts\, perfect for gift giving during the holidays. This pop–up event totally supports the artist! Frosty Friday\, November 27 • 10 am–2 pm FREE
-URL:https://www.visitfrederick.org/event/pop-up-artists-at-the-gift-gallery%3a-clustered-spires-quilt-guild/26299/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventstoneygardenschristmasholidaycraftshow26openhouse22631-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261207
 SUMMARY:Stoney Gardens Christmas Holiday Craft Show & Open House
@@ -158,26 +68,8 @@ DESCRIPTION:A 30-year running annual craft show featuring a large selection of c
 URL:https://www.visitfrederick.org/event/stoney-gardens-christmas-holiday-craft-show-%26-open-house/22631/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventthecooljerksreunionconcert26377-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:The COOL JERKS Reunion Concert
-DESCRIPTION:Here is your invite to a night of awesome music\, dancing\, drinks and fun! Please join us (and all your favorite people) for the COOL JERKS reunion concert sponsored by Rice Tire Company on Black Friday\, November 27 at Rockwell Brewery. Doors open at 6:00\, music 7-11. The Cool Jerks were the band you called when you wanted a party to be unforgettable! They are known for their high energy R&B\, blazing hot horns\, a rhythm section that made you want to dance\, paired with some of the areas finest vocals. This reunion is about more than just great music! A portion of the proceeds from this special event will benefit St. Jude‘s Children’s Hospital. So here’s your chance to do something wonderful while having an absolutely unforgettable time! Call Troy Remsburg for tickets at 301-748-3181. Don't miss out on the fun! Get here early to grab a seat near the stage!
-URL:https://www.visitfrederick.org/event/the-cool-jerks-reunion-concert/26377/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261127@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:The Crater Sisters' Christmas Special
-DESCRIPTION:When the entire cast and crew quit thirty minutes before her comeback special\, a diva is forced to reunite with the sister she’s not spoken to in three decades. A zany\, musical romp filled with ghosts\, wonder\, delusion\, and the magic of the holidays! Created in part by MET Ensemble Member\, Lori Boyd. THE CRATER SISTERS’ CHRISTMAS SPECIAL BY JOHN MOROGIELLO AND LORI BOYD DIRECTED BY LYNN SHAPR SPEARS MUSIC DIRECTED BY MELYNDA BURDETTE WINTROL CHOREOGRAPHED BY JULIE HERBER NOVEMBER 20 – DECEMBER 20
-URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:2026 Exhibits at Museum of Frederick County History
@@ -186,7 +78,7 @@ URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-co
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventartiststalk3alegendmythlore26438-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Artists' Talk: Legend! Myth! Lore!
@@ -195,7 +87,7 @@ URL:https://www.visitfrederick.org/event/artists-talk%3a-legend!-myth!-lore!/264
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -204,7 +96,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventghosttoursofhistoricfrederick25002-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Ghost Tours of Historic Frederick
@@ -213,7 +105,7 @@ URL:https://www.visitfrederick.org/event/ghost-tours-of-historic-frederick/25002
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventholidaywreathsalepresentedbythemiddletownvalleyhistoricalsociety26394-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261213
 SUMMARY:Holiday Wreath Sale Presented by the Middletown Valley Historical Society
@@ -222,7 +114,7 @@ URL:https://www.visitfrederick.org/event/holiday-wreath-sale-presented-by-the-mi
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventpilates26pintsatsmoketownbrewingwithleighgeorge26315-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Pilates & Pints at Smoketown Brewing with Leigh George
@@ -231,7 +123,7 @@ URL:https://www.visitfrederick.org/event/pilates-%26-pints-at-smoketown-brewing-
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventplushiespistonsandholidaytraditions26389-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Plushies\, Pistons\, and Holiday Traditions
@@ -240,7 +132,7 @@ URL:https://www.visitfrederick.org/event/plushies-pistons-and-holiday-traditions
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventpopupartistsatthegiftgallery3amarthapierce26300-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Pop-Up Artists at the Gift Gallery: Martha Pierce
@@ -249,7 +141,7 @@ URL:https://www.visitfrederick.org/event/pop-up-artists-at-the-gift-gallery%3a-m
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsilentfilmseries3awings192726106-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:SILENT FILM Series: Wings (1927)
@@ -258,7 +150,7 @@ URL:https://www.visitfrederick.org/event/silent-film-series%3a-wings-(1927)/2610
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsmallbusinesssaturdayholidaymarket26352-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Small Business Saturday Holiday Market
@@ -267,7 +159,7 @@ URL:https://www.visitfrederick.org/event/small-business-saturday-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthanksgivingsalsadanceparty26378-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Thanksgiving Salsa Dance Party
@@ -276,7 +168,7 @@ URL:https://www.visitfrederick.org/event/thanksgiving-salsa-dance-party/26378/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:The Crater Sisters' Christmas Special
@@ -285,7 +177,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261128@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -293,8 +185,26 @@ DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bou
 URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventthetombloodduo26205-20261128@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:The Tom Blood Duo
+DESCRIPTION:Join us in welcoming back The Tom Blood Duo to our stage! Featuring seasoned musicians Tom Blood and Chris Marsh\, this dynamic duo is bringing a versatile setlist of acoustic classic rock favorites for the perfect evening soundtrack.
+URL:https://www.visitfrederick.org/event/the-tom-blood-duo/26205/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventtubachristmas17584-20261128@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Tuba Christmas
+DESCRIPTION:Christmas…Tuba-style Merry Tubachristmas® will celebrate its 52nd year. Created by Harvey Phillips\, Merry Tubachristmas® 2026 concerts will be presented in over 300 cities throughout the United States and in several foreign countries. Tubachristmas® is an annual event created to honor Dr. Harvey G. Phillips’ teacher\, mentor\, friend\, and associate\, the late great tubist William J. Bell. Every Tubachristmas® performance features traditional Christmas carols especially arranged by American composer Alec Wilder. Through Wilder\, Tubachristmas® concerts pay tribute to composers who have embraced these noble instruments with solo and ensemble compositions. It’s no wonder why the warm toned\, smooth organ sounds of the tuba-euphonium choir has won the ears and hearts of every audience\, making a Tubachristmas® concert an established Christmas tradition in cities throughout the world Learn more about Tubachristmas® at their official website.
+URL:https://www.visitfrederick.org/event/tuba-christmas/17584/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261129@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -302,8 +212,35 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfrederickcitymarket11348-20261129@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Frederick City Market
+DESCRIPTION:The Frederick City Market is a local food and artisan market located in the historic district of Downtown Frederick\, Maryland. Join us on every Sunday from May through November. Parking is free on Sundays and there are usually plenty of spots on 7th Street and Market Street. You can park at Gravel and Grind (15 E 6th Street) and walk through the gap into the market lot.
+URL:https://www.visitfrederick.org/event/frederick-city-market/11348/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventmountolivetcemeteryhistory26mysterytour26065-20261129@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Mount Olivet Cemetery History & Mystery Tour
+DESCRIPTION:Discover Frederick’s Past as we Navigate through the Labyrinth of Graves\, Crypts and Monuments of Historic Mount Olivet Cemetery. One of Maryland’s Largest and most Beautiful Cemeteries. Final Resting Place of Francis Scott Key\, Author of our National Anthem\, the Star Spangled Banner\; Maryland's first Governor\, Thomas Johnson and Civil War Heroine\, Barbara Fritchie. Tour also includes Intriguing Facts about the Cemetery’s Origin\, Tombstone Design\, Grave Robbing\, Mass Graves\, plus stops at other Distinctive Burial Plots\, including Revolutionary War\, War of 1812 and Civil War. Tour concludes with a visit to the Key Memorial Chapel. Reservations Required. (This is Not a Ghost Tour)
+URL:https://www.visitfrederick.org/event/mount-olivet-cemetery-history-%26-mystery-tour/26065/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsantavisitstruestandarddistilling26423-20261129@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Santa Visits True Standard Distilling
+DESCRIPTION:Bring the little ones to meet Santa inside and enjoy the complementary cookies and hot chocolate\, plus plenty of Christmas magic with all our decor! Giving Back This Holiday Season: We’re proud to partner with the Boys & Girls Club of Frederick County and SHIP (Student Homelessness Initiative Partnership) to help make the holidays brighter for local children and families. Bring a new\, unwrapped toy to donate! Prefer to give another way? QR codes will be available for monetary donations. Every contribution helps spread holiday joy. A few things to know: • This is a special family-friendly Santa event. • No tickets or reservations are required. • Donations are encouraged but never required to attend. Join us for free sweet treats\, photos with Santa\, and holiday memories with your little ones!
+URL:https://www.visitfrederick.org/event/santa-visits-true-standard-distilling/26423/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261129@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:The Crater Sisters' Christmas Special
@@ -312,7 +249,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261129@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -320,8 +257,53 @@ DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bou
 URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventworldballetcompany3athenutcracker21092-20261129@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:World Ballet Company: The Nutcracker
+DESCRIPTION:Embark on a Magical Holiday Adventure Celebrate the season with The Nutcracker \, a heartwarming ballet that brings dreams into reality. Featuring 40 world-class dancers\, over 150 sparkling hand-sewn costumes\, and breathtaking hand-crafted sets\, World Ballet Company’s enchanting production is the perfect way to make lasting holiday memories. Join Clara on Christmas Eve as her beloved Nutcracker springs to life\, leading her on a wondrous journey filled with swirling snowflakes\, mischievous mice\, and a visit to the dazzling Kingdom of Sweets. Gather the whole family and step into a world where toys come alive\, magic fills the air\, and every moment is touched with holiday wonder! Learn more about this performance and The World Ballet Company by visiting their official website. Make it a group experience! Special pricing is available for groups of 10 or more: worldballetcompany.com/group-tickets.
+URL:https://www.visitfrederick.org/event/world-ballet-company%3a-the-nutcracker/21092/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventgingerbreadcookiedecoratingsocial26327-20261130@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261214
+SUMMARY:Gingerbread Cookie Decorating Social
+DESCRIPTION:This is a cookie social and NOT a class\; children 4+ permitted with adult. Buy multiple seats at once and save\; select option that works best for you. The Learning Kitchen at Chocolates and Tomatoes Farm is providing painted cookie samples for viewing and inspiration\, holiday music for listening\, plus: 75-minutes of social time with (note that times vary by date): Gingerbread cookies in the shapes you selected at registration. You will select one of the following for the group you are registering: All Gingerbread Men Mix of Winter\, Christmas\, and Toys (for example snowflakes\, Christmas tree\, train\, and gingerbread man) Mix of Hanukkah and Winter (for example dreidel\, mitten\, gingerbread man) The number of cookies per person varies based on adult or child registration 10 cookies for each person registered as an adult 5 cookies for each person registered as a child (please register children 4-9 years as children) Cookie paints in multiple colors and paint brushes (up to 3 paint brushes per person) When you leave the social: Your cookies A container for bringing home your painted cookies Recipes for making your own gingerbread cookies and cookie paints In this 75 minute session\, you will enjoy time with friends and family while you paint gingerbread cookies and listen to holiday music. We will assign your seats to particular tables based on how you register. Please look for your group's name to find you seat. Your pre-selected cookies will be waiting for you! ALLERGEN/DIETARY NOTE: cookies contain gluten and eggs\; cookie paint contains milk. We will have hot tea\, hot chocolate\, and cold water available\, Feel free to bring nonalcoholic beverages with you. If you have any questions \, please contact us at CandTFarmInfo@gmail.com. Check out what other classes we have and what else is going on at the farm at : www.chocolatesandtomatoes.com
+URL:https://www.visitfrederick.org/event/gingerbread-cookie-decorating-social/26327/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsandboxbrewhouse23336-20261130@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Pour House Trivia at Sandbox Brewhouse
+DESCRIPTION:Monday nights presented by Pour House Trivia are so ON! Every Monday\, 7-close. Bring a friend\, grab a beer\, and be prepared to test your knowledge with your host\, Ian\, from Pour House Trivia.
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-sandbox-brewhouse/23336/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261201@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20261201@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261202@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -329,17 +311,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261202@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261203@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:2026 Exhibits at Museum of Frederick County History
@@ -348,7 +321,7 @@ URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-co
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261203@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -356,8 +329,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261203@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261203@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:The Crater Sisters' Christmas Special
@@ -366,7 +348,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261204@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:2026 Exhibits at Museum of Frederick County History
@@ -375,7 +357,7 @@ URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-co
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261204@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -383,26 +365,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261204@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventguidedexhibittours25817-20261204@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Guided Exhibit Tours
-DESCRIPTION:Experience the Museum of Frederick County History through a guided tour. Join the staff and volunteers who curated our 2026 exhibits as they explore our various galleries. Each tour is a unique experience based on the interests of the group and what special things staff wants to highlight that week. Descriptions of each week's tour can be found on the Heritage Frederick website\, which includes accessibility notes. Tours are included with admission!
-URL:https://www.visitfrederick.org/event/guided-exhibit-tours/25817/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261204@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:The Crater Sisters' Christmas Special
@@ -411,7 +375,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261205@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:2026 Exhibits at Museum of Frederick County History
@@ -420,7 +384,7 @@ URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-co
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261205@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -429,7 +393,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261205@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:The Crater Sisters' Christmas Special
@@ -438,7 +402,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261205@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -447,7 +411,7 @@ URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extr
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261206@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -456,7 +420,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261206@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:The Crater Sisters' Christmas Special
@@ -465,7 +429,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261206@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -473,8 +437,35 @@ DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bou
 URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsandboxbrewhouse23336-20261207@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Pour House Trivia at Sandbox Brewhouse
+DESCRIPTION:Monday nights presented by Pour House Trivia are so ON! Every Monday\, 7-close. Bring a friend\, grab a beer\, and be prepared to test your knowledge with your host\, Ian\, from Pour House Trivia.
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-sandbox-brewhouse/23336/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261208@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20261208@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261209@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -482,17 +473,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261209@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261210@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:2026 Exhibits at Museum of Frederick County History
@@ -501,7 +483,7 @@ URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-co
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261210@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -509,8 +491,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261210@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261210@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:The Crater Sisters' Christmas Special
@@ -519,7 +510,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261211@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:2026 Exhibits at Museum of Frederick County History
@@ -528,7 +519,7 @@ URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-co
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261211@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -536,26 +527,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261211@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventguidedexhibittours25817-20261211@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Guided Exhibit Tours
-DESCRIPTION:Experience the Museum of Frederick County History through a guided tour. Join the staff and volunteers who curated our 2026 exhibits as they explore our various galleries. Each tour is a unique experience based on the interests of the group and what special things staff wants to highlight that week. Descriptions of each week's tour can be found on the Heritage Frederick website\, which includes accessibility notes. Tours are included with admission!
-URL:https://www.visitfrederick.org/event/guided-exhibit-tours/25817/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261211@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:The Crater Sisters' Christmas Special
@@ -564,7 +537,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261212@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:2026 Exhibits at Museum of Frederick County History
@@ -573,7 +546,7 @@ URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-co
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261212@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -582,7 +555,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261212@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:The Crater Sisters' Christmas Special
@@ -591,7 +564,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261212@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -600,7 +573,7 @@ URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extr
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261213@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -609,7 +582,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261213@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Crater Sisters' Christmas Special
@@ -618,7 +591,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261213@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -626,8 +599,35 @@ DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bou
 URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsandboxbrewhouse23336-20261214@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Pour House Trivia at Sandbox Brewhouse
+DESCRIPTION:Monday nights presented by Pour House Trivia are so ON! Every Monday\, 7-close. Bring a friend\, grab a beer\, and be prepared to test your knowledge with your host\, Ian\, from Pour House Trivia.
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-sandbox-brewhouse/23336/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261215@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20261215@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261216@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -635,17 +635,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261216@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261217@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -653,8 +644,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261217@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261217@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:The Crater Sisters' Christmas Special
@@ -663,7 +663,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261218@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -671,17 +671,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261218@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261218@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:The Crater Sisters' Christmas Special
@@ -690,7 +681,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261219@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -699,7 +690,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261219@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:The Crater Sisters' Christmas Special
@@ -708,7 +699,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261219@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -717,7 +708,7 @@ URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extr
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261220@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -726,7 +717,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261220@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Crater Sisters' Christmas Special
@@ -735,7 +726,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261220@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -743,8 +734,35 @@ DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bou
 URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsandboxbrewhouse23336-20261221@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pour House Trivia at Sandbox Brewhouse
+DESCRIPTION:Monday nights presented by Pour House Trivia are so ON! Every Monday\, 7-close. Bring a friend\, grab a beer\, and be prepared to test your knowledge with your host\, Ian\, from Pour House Trivia.
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-sandbox-brewhouse/23336/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261222@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20261222@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261223@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -752,17 +770,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261223@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261224@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -770,8 +779,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261224@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261225@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -779,17 +797,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261225@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261226@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -798,7 +807,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261227@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -806,8 +815,26 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261229@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20261229@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261230@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -815,17 +842,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261230@visitfrederick
-DTSTAMP:20261127T192538Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261231@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -833,8 +851,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261231@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270101@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -843,7 +870,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270102@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -852,7 +879,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270103@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -860,8 +887,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270105@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270106@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -870,7 +906,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270107@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -879,7 +915,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270108@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -888,7 +924,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270109@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -897,11 +933,398 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270110@visitfrederick
-DTSTAMP:20261127T192538Z
+DTSTAMP:20261128T180447Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Christmas on Carroll at True Standard Distilling
 DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experience our festive decor\, soak up the Christmas vibes\, and sip on our delicious Dangerous Summer holiday cocktails!
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270112@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270119@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270126@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270202@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270209@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270216@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270223@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270302@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270309@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270316@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270323@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270330@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270406@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270413@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270420@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270427@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270504@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270511@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270518@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270525@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270601@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270608@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270615@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270622@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270629@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270706@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270713@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270720@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270727@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270803@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270810@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270817@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270824@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270831@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270907@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270914@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270921@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20270928@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20271005@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20271012@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20271019@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20271026@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfirsttuesdaykaraoke26212-20271102@visitfrederick
+DTSTAMP:20261128T180447Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:First Tuesday Karaoke
+DESCRIPTION:Your Tuesday night just got better… Join us every first Tuesday at 7PM for Sandbox Karaoke Night! Whether you're itching to sing your heart out to Whitney Houston or bring the energy with a crowd-pleasing Lady Gaga hit\, all voices and skill levels are welcome. The mic is open\, taps are flowing\, and vibes are right!
+URL:https://www.visitfrederick.org/event/first-tuesday-karaoke/26212/
 END:VEVENT
 END:VCALENDAR
