@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Visit Frederick Events
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventmerry26brightholidaylightsexperience22605-20251128@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20251128
 DTEND;VALUE=DATE:20270104
 SUMMARY:Merry & Bright Holiday Lights Experience
@@ -15,7 +15,7 @@ URL:https://www.visitfrederick.org/event/merry-%26-bright-holiday-lights-experie
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgaverfarmschristmasseason26426-20261121@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261224
 SUMMARY:Gaver Farm's Christmas Season
@@ -23,26 +23,17 @@ DESCRIPTION:Christmas Tree Cutting: huge selection of gorgeous Douglas Fir\, Can
 URL:https://www.visitfrederick.org/event/gaver-farms-christmas-season/26426/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventholidaywreathsalepresentedbythemiddletownvalleyhistoricalsociety26394-20261128@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261213
-SUMMARY:Holiday Wreath Sale Presented by the Middletown Valley Historical Society
-DESCRIPTION:Please consider a visit to the Middletown Valley Historical Society Carriage House/Barn for various local gifts and live decorated wreaths. Saturdays\, November 28\, December 5 and December 12\, from 9 am to 2 pm.
-URL:https://www.visitfrederick.org/event/holiday-wreath-sale-presented-by-the-middletown-valley-historical-society/26394/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventcabaretdelenfer26446-20261204@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261213
-SUMMARY:Cabaret de L'Enfer
-DESCRIPTION:Welcome to The Katz Zazz\, a Cabaret de L'Enfer\, Dante's most laid back circle of Hell. A surrealistic fever dream scraping the struggles of mental illness\, inspired by Bulgakov's novel The Master and Margarita. A little decadence A little damnation. A hell of a night. This premiere production presented by Ardeo Theatre and Dizzy Miss Lizzie’s Roadside Review.
-URL:https://www.visitfrederick.org/event/cabaret-de-lenfer/26446/
+UID:httpswwwvisitfrederickorgeventgingerbreadcookiedecoratingsocial26327-20261130@visitfrederick
+DTSTAMP:20261213T015717Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261214
+SUMMARY:Gingerbread Cookie Decorating Social
+DESCRIPTION:This is a cookie social and NOT a class\; children 4+ permitted with adult. Buy multiple seats at once and save\; select option that works best for you. The Learning Kitchen at Chocolates and Tomatoes Farm is providing painted cookie samples for viewing and inspiration\, holiday music for listening\, plus: 75-minutes of social time with (note that times vary by date): Gingerbread cookies in the shapes you selected at registration. You will select one of the following for the group you are registering: All Gingerbread Men Mix of Winter\, Christmas\, and Toys (for example snowflakes\, Christmas tree\, train\, and gingerbread man) Mix of Hanukkah and Winter (for example dreidel\, mitten\, gingerbread man) The number of cookies per person varies based on adult or child registration 10 cookies for each person registered as an adult 5 cookies for each person registered as a child (please register children 4-9 years as children) Cookie paints in multiple colors and paint brushes (up to 3 paint brushes per person) When you leave the social: Your cookies A container for bringing home your painted cookies Recipes for making your own gingerbread cookies and cookie paints In this 75 minute session\, you will enjoy time with friends and family while you paint gingerbread cookies and listen to holiday music. We will assign your seats to particular tables based on how you register. Please look for your group's name to find you seat. Your pre-selected cookies will be waiting for you! ALLERGEN/DIETARY NOTE: cookies contain gluten and eggs\; cookie paint contains milk. We will have hot tea\, hot chocolate\, and cold water available\, Feel free to bring nonalcoholic beverages with you. If you have any questions \, please contact us at CandTFarmInfo@gmail.com. Check out what other classes we have and what else is going on at the farm at : www.chocolatesandtomatoes.com
+URL:https://www.visitfrederick.org/event/gingerbread-cookie-decorating-social/26327/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsantasfarmfest11418-20261205@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261214
 SUMMARY:Santa's Farm Fest
@@ -51,7 +42,7 @@ URL:https://www.visitfrederick.org/event/santas-farm-fest/11418/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventachristmascarol20748-20261211@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:A Christmas Carol
@@ -60,7 +51,7 @@ URL:https://www.visitfrederick.org/event/a-christmas-carol/20748/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasinthevalleyattheshrine26330-20261211@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Christmas in the Valley at The Shrine
@@ -68,53 +59,8 @@ DESCRIPTION:Step back into 1818 and experience a season of faith\, anticipation\
 URL:https://www.visitfrederick.org/event/christmas-in-the-valley-at-the-shrine/26330/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgevent2026exhibitsatmuseumoffrederickcountyhistory24908-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:2026 Exhibits at Museum of Frederick County History
-DESCRIPTION:Take a deep dive into various topics that have defined Frederick's history\, as we celebrate America's 250th anniversary and our County's role in the Revolution. Featuring brand new exhibits: Cultivating Independence: Frederick in the Revolution Witnessing Revolution All Saints Street: Avenue to the History of Frederick and Its African American Community Growing Gold: A History of Frederick’s Goldfish Industry And returning favorites: Etchison Connections Timeless Toys 24 E Church Street Decorative Arts See our all new and renovated exhibits\, March 7\,2026 through December 12\, 2026. Buy tickets here.
-URL:https://www.visitfrederick.org/event/2026-exhibits-at-museum-of-frederick-county-history/24908/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventbangles26brews26203-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Bangles & Brews
-DESCRIPTION:This holiday season\, enjoy a seasonal Bangles & Brews: custom memory wire bracelet workshop! Join Kris Reifel\, the artisan behind KMR Original Jewelry\, in this beginner-friendly workshop. You will design a beautiful stacked memory wire bracelet using your choice of beads and colors to create a one-of-a-kind piece to add to your collection or gift to someone special. All tools and materials will be provided\, including holiday themed options. Your ticket includes a unique charm centerpiece for your bracelet\; a Sandbox beer\, NA\, or soda to enjoy while you work\; and a relaxing\, cozy workshop experience.
-URL:https://www.visitfrederick.org/event/bangles-%26-brews/26203/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Christmas on Carroll at True Standard Distilling
-DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experience our festive decor\, soak up the Christmas vibes\, and sip on our delicious Dangerous Summer holiday cocktails!
-URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventcozyatbav26476-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Cozy at BAV
-DESCRIPTION:Every Saturday in December at 1 PM\, we’re welcoming some incredibly talented local artists to fill the tasting room with cozy winter tunes. Gather your friends\, grab a glass of your favorite BAV wine\, settle in\, and spend a little time enjoying the slower moments of the season. We can’t think of a better way to spend a winter Saturday! Reservations are recommended for indoor seating\, but if the festive mood strikes - we always take walk ins!!
-URL:https://www.visitfrederick.org/event/cozy-at-bav/26476/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventdanceunlimitedstorytime26465-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Dance Unlimited Storytime!
-DESCRIPTION:Join us for 45 minutes of imagination and fun at Dance Unlimited! Little ones will enjoy an engaging story time\, action songs\, a fun craft\, and lots of opportunities to dance and play. It’s the perfect way for young children to experience the joy of movement in a fun and welcoming environment! For ages 3-6.
-URL:https://www.visitfrederick.org/event/dance-unlimited-storytime!/26465/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgentleyogaflow3aabeginneryogaclass25945-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261227
 SUMMARY:Gentle Yoga Flow: A Beginner Yoga Class
@@ -123,7 +69,7 @@ URL:https://www.visitfrederick.org/event/gentle-yoga-flow%3a-a-beginner-yoga-cla
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventhighlandsfortheholidays26339-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261221
 SUMMARY:Highlands for the Holidays
@@ -131,89 +77,17 @@ DESCRIPTION:Meet Highland Cows this Holiday Season! If you want to spread some h
 URL:https://www.visitfrederick.org/event/highlands-for-the-holidays/26339/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventholidayghosttoursofhistoricfrederick26407-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Holiday Ghost Tours of Historic Frederick
-DESCRIPTION:Take a Remarkable Journey through Frederick’s Gruesome and Bloody Past. Nearly 300 Years of War\, Executions and Revenge. True Documented Stories of the “Paranormal” with \\
-URL:https://www.visitfrederick.org/event/holiday-ghost-tours-of-historic-frederick/26407/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventholidaylocalmakersmarketsip26shop26422-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Holiday Local Maker's Market Sip & Shop
-DESCRIPTION:It’s tiiiimmmmeeeeeeeee! Mark your calendars for our final maker’s market of the year\, The Holiday Sip & Shop. As always\, we’re bringing you a wonderful array of artisan goods and creations right here from your local Maryland community. Saturday\, December 12th from 10-3pm in the @gravelandgrind parking lot. Handmade is BESTmade\, especially when it’s locally curated just for you 🫶🏼 See you soon\, Frederick!
-URL:https://www.visitfrederick.org/event/holiday-local-makers-market-sip-%26-shop/26422/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventjointcareandconsciousrest3ayinandrestorativeyogadayretreatwithmachelleleeandtaralemerise26323-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Joint Care and Conscious Rest: Yin and Restorative Yoga Day Retreat with Machelle Lee and Tara Lemerise
-DESCRIPTION:Day retreats create a meaningful pause to step out of the day to day responsibilities and reset. Through yoga practices and community connection Machelle and Tara invite you to join us in creating a sacred space to wind down slowly and deeply pause to reveal calm\, clarity\, and joy. In this day-retreat\, Tara and Machelle will co-lead a full-body\, gentle yoga practice to untangle tension in the body and the mind. Machelle will then guide you through a nurturing Yin Yoga practice designed for the support of the joints\, ligaments\, and fascia of the shoulders\, low back\, sacrum and spine while reading mediative texts to soothe your soul. After a break\, Tara will guide you in winding down even more through a series of propped Restorative Yoga poses. With calming music and very little talking\, Restorative Yoga consists of doing less in order to receive more. The practice soothes the nervous system\, quiets the mind\, and releases deeply held tension within the body in a completely passive way. The combination Gentle Yoga\, Yin Yoga and Restorative Yoga will move progressively into a profoundly relaxing afternoon to remember the gift of who you are a little more clearly!
-URL:https://www.visitfrederick.org/event/joint-care-and-conscious-rest%3a-yin-and-restorative-yoga-day-retreat-with-machelle-lee-and-tara-lemerise/26323/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventjollyjubileefeaturingbreakfastwithsanta26451-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Jolly Jubilee featuring Breakfast with Santa
-DESCRIPTION:Join us Saturday\, December 12th\, from 9am to 1pm for the 2026 Jolly Jubilee featuring Breakfast with Santa. At the Walkersville High School Enjoy hot\, freshly made breakfast\, live music\, games and crafts\, stories\, songs\, face painting\, a meet-and-greet with Mrs. Claus\, and pictures with Santa all included with the price of admission. You can also shop for holiday gifts\, decor\, and handmade treasures with our beloved local vendors. There is something for everyone. Visit our event page for details and tickets! Advance ticket sales or pay at the door. Under 3 - Free Ages 3-12 - $5 Ages 13-Adult - $10 Seniors - $5 *Vendor goods\, craft & bake sale items\, as well as extra raffle tickets are available separately during the event.
-URL:https://www.visitfrederick.org/event/jolly-jubilee-featuring-breakfast-with-santa/26451/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventmuseumsbycandlelight9358-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Museums By Candlelight
-DESCRIPTION:Celebrate Frederick County history and heritage during the annual Museums by Candlelight program on Saturday\, December 12th. Once a year\, Frederick County’s numerous historic sites and museums provide visitors with a living reminder of this area's remarkable past. During Museums by Candlelight\, special programming and hands-on fun will delight visitors of all ages\, and special children's activities are featured at most locations. Learn more about the event and plan your visit
-URL:https://www.visitfrederick.org/event/museums-by-candlelight/9358/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventpopupartistsatthegiftgallery3aalisonarmour26371-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Pop-Up Artists at the Gift Gallery: Alison Armour
-DESCRIPTION:Shop small this season and support local artists! Meet artist Alison Armour\, who will be showcasing paper quilling creations\, perfect for gift giving during the holidays. This pop–up event totally supports the artist! Saturday\, December 12 • 10 am–3 pm
-URL:https://www.visitfrederick.org/event/pop-up-artists-at-the-gift-gallery%3a-alison-armour/26371/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventqueeraoke25888-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Queeraoke
-DESCRIPTION:Every Second Saturday come and sing your heart out in a safe space in Downtown Frederick! Queeraoke is a karaoke experience like you’ve never had before with your host Black-Eyed Suzy (they/them)\, rolling out games\, challenges\, and sing alongs to keep the vibes flowing. Enjoy the classy drinks from Tenth Ward\, our favorite ally business who knows Pride is 365 days in a year! Let’s support them as they support us in providing a safe space to gather in downtown Frederick. Visit Queeraoke.com to keep up with latest events!
-URL:https://www.visitfrederick.org/event/queeraoke/25888/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventsantaclausvisitsfrederickairport24545-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Santa Claus Visits Frederick Airport
-DESCRIPTION:Santa Is Cleared for Landing at Frederick Airport! Santa Claus will make his grand arrival at Frederick Airport again this year! Bring the family for a morning filled with fun holiday activities led by Santa’s elves. Your kids can let Father Christmas know what’s on their wish lists! Activities include: Ride on toy airplanes Coloring STEM demonstrations Flight simulator (child ride) Drone cage Please message us if your child needs special accommodation. We are happy to see what we can do to make this an enjoyable experience! Schedule: 8:30 AM – 8:45 AM Ho! Ho! Ho! Santa arrives via airplane! 9:00 AM – 9:30 AM Sensory-friendly visits with Santa and Mrs. Claus. Santa and their reindeer have a long sleigh ride and need some magical quiet time. There will be no loud noises or music during the first 30 minutes\, and the SIM and drone cage will not be operating during this time. Please leave these time slots open for families who need a low-stimulation environment. 9:30 AM – 10:45 AM Visits with Santa and Mrs. Claus 10:45 AM – 11:00 AM Break time. Santa and Mrs. Claus must tend to their reindeer for a few minutes. 11:00 AM – 1:30 PM Visits with Santa and Mrs. Claus continue 1:30 PM Santa Departs Registration Alert: To sit on Santa’s lap\, please register ahead of time! We’re asking for a holiday $9 donation per family (non-refundable)\, which goes straight to the Sugarloaf Ninety-Nines Aviation Scholarship fund. All other activities are open to everyone\, no registration is needed! Antlers Up: Santa’s flight plan and arrival via airplane depend on nice\, not naughty\, weather
-URL:https://www.visitfrederick.org/event/santa-claus-visits-frederick-airport/24545/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261212@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:The Crater Sisters' Christmas Special
-DESCRIPTION:When the entire cast and crew quit thirty minutes before her comeback special\, a diva is forced to reunite with the sister she’s not spoken to in three decades. A zany\, musical romp filled with ghosts\, wonder\, delusion\, and the magic of the holidays! Created in part by MET Ensemble Member\, Lori Boyd. THE CRATER SISTERS’ CHRISTMAS SPECIAL BY JOHN MOROGIELLO AND LORI BOYD DIRECTED BY LYNN SHAPR SPEARS MUSIC DIRECTED BY MELYNDA BURDETTE WINTROL CHOREOGRAPHED BY JULIE HERBER NOVEMBER 20 – DECEMBER 20
-URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
+UID:httpswwwvisitfrederickorgeventbrunchbazaarattenthward3abrunchshopping26cocktails26445-20261213@visitfrederick
+DTSTAMP:20261213T015717Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Brunch Bazaar at Tenth Ward: Brunch\, Shopping & Cocktails
+DESCRIPTION:Get your brunch fix and holiday shopping done all in one place at the Brunch Bazaar at Tenth Ward! Join us Sunday\, December 13\, 2026\, at Tenth Ward Distilling Company for a deliciously fun day of brunch bites\, unique gifts\, local goodies\, and all the breakfast-inspired bevvies your heart desires. Browse a variety of vendors offering one-of-a-kind finds while enjoying tasty brunch offerings and creative cocktails at Tenth Ward’s Cocktail Bar and Tasting Room. Hosted in collaboration with Sass Magazine\, this is the perfect excuse to sip\, shop\, snack\, and spend your Sunday with us! Bring your friends\, bring your shopping list\, and come hungry!
+URL:https://www.visitfrederick.org/event/brunch-bazaar-at-tenth-ward%3a-brunch-shopping-%26-cocktails/26445/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261213@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -221,8 +95,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpopupartistsatthegiftgallery3amarkadler26372-20261213@visitfrederick
+DTSTAMP:20261213T015717Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Pop-Up Artists at the Gift Gallery: Mark Adler
+DESCRIPTION:Shop small this season and support local artists! Meet artist Mark Adler\, who will be showcasing tiny paintings\, perfect for gift giving during the holidays. This pop–up event totally supports the artist! Sunday\, December 13 • 12–4 pm
+URL:https://www.visitfrederick.org/event/pop-up-artists-at-the-gift-gallery%3a-mark-adler/26372/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261213@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Crater Sisters' Christmas Special
@@ -230,8 +113,17 @@ DESCRIPTION:When the entire cast and crew quit thirty minutes before her comebac
 URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261213@visitfrederick
+DTSTAMP:20261213T015717Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
+DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bound to be the biggest extravaganza ever! The Unlimited Squirrels deck the halls and Elephant and Piggie come ready to celebrate! But will The Pigeon join in the festivities\, or will he run all the way to the North Pole in search of the greatest gift ever? Terrific tunes\, silly stories\, goofy gifts\, audience antics: it's all in this brand-new musical party that sleighs!
+URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261216@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -239,17 +131,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261216@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261217@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -258,7 +141,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261217@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:The Crater Sisters' Christmas Special
@@ -267,7 +150,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261218@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -275,17 +158,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261218@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261218@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:The Crater Sisters' Christmas Special
@@ -294,7 +168,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261219@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -303,7 +177,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcozyatbav26476-20261219@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Cozy at BAV
@@ -312,7 +186,7 @@ URL:https://www.visitfrederick.org/event/cozy-at-bav/26476/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventholidayghosttoursofhistoricfrederick26407-20261219@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Holiday Ghost Tours of Historic Frederick
@@ -321,7 +195,7 @@ URL:https://www.visitfrederick.org/event/holiday-ghost-tours-of-historic-frederi
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventqueeraoke25888-20261219@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Queeraoke
@@ -330,7 +204,7 @@ URL:https://www.visitfrederick.org/event/queeraoke/25888/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261219@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:The Crater Sisters' Christmas Special
@@ -338,8 +212,17 @@ DESCRIPTION:When the entire cast and crew quit thirty minutes before her comebac
 URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261219@visitfrederick
+DTSTAMP:20261213T015717Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
+DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bound to be the biggest extravaganza ever! The Unlimited Squirrels deck the halls and Elephant and Piggie come ready to celebrate! But will The Pigeon join in the festivities\, or will he run all the way to the North Pole in search of the greatest gift ever? Terrific tunes\, silly stories\, goofy gifts\, audience antics: it's all in this brand-new musical party that sleighs!
+URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261220@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -348,7 +231,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261220@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Crater Sisters' Christmas Special
@@ -356,8 +239,17 @@ DESCRIPTION:When the entire cast and crew quit thirty minutes before her comebac
 URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261220@visitfrederick
+DTSTAMP:20261213T015717Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
+DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bound to be the biggest extravaganza ever! The Unlimited Squirrels deck the halls and Elephant and Piggie come ready to celebrate! But will The Pigeon join in the festivities\, or will he run all the way to the North Pole in search of the greatest gift ever? Terrific tunes\, silly stories\, goofy gifts\, audience antics: it's all in this brand-new musical party that sleighs!
+URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261223@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -365,17 +257,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261223@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261224@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -384,7 +267,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261225@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -392,17 +275,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261225@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261226@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -411,7 +285,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcozyatbav26476-20261226@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Cozy at BAV
@@ -420,7 +294,7 @@ URL:https://www.visitfrederick.org/event/cozy-at-bav/26476/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventholidayghosttoursofhistoricfrederick26407-20261226@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Holiday Ghost Tours of Historic Frederick
@@ -429,7 +303,7 @@ URL:https://www.visitfrederick.org/event/holiday-ghost-tours-of-historic-frederi
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventqueeraoke25888-20261226@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Queeraoke
@@ -438,7 +312,7 @@ URL:https://www.visitfrederick.org/event/queeraoke/25888/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261227@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -447,7 +321,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261230@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -455,17 +329,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261230@visitfrederick
-DTSTAMP:20261212T030944Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261231@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -474,7 +339,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270101@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -483,7 +348,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270102@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -492,7 +357,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventqueeraoke25888-20270102@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Queeraoke
@@ -501,7 +366,7 @@ URL:https://www.visitfrederick.org/event/queeraoke/25888/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270103@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -510,7 +375,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270106@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -519,7 +384,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270107@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -528,7 +393,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270108@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -537,7 +402,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270109@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -546,7 +411,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventqueeraoke25888-20270109@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Queeraoke
@@ -555,7 +420,7 @@ URL:https://www.visitfrederick.org/event/queeraoke/25888/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270110@visitfrederick
-DTSTAMP:20261212T030944Z
+DTSTAMP:20261213T015717Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Christmas on Carroll at True Standard Distilling
