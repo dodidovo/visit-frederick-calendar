@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Visit Frederick Events
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventmerry26brightholidaylightsexperience22605-20251128@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20251128
 DTEND;VALUE=DATE:20270104
 SUMMARY:Merry & Bright Holiday Lights Experience
@@ -15,7 +15,7 @@ URL:https://www.visitfrederick.org/event/merry-%26-bright-holiday-lights-experie
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgaverfarmschristmasseason26426-20261121@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261224
 SUMMARY:Gaver Farm's Christmas Season
@@ -23,53 +23,8 @@ DESCRIPTION:Christmas Tree Cutting: huge selection of gorgeous Douglas Fir\, Can
 URL:https://www.visitfrederick.org/event/gaver-farms-christmas-season/26426/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventgingerbreadcookiedecoratingsocial26327-20261130@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261214
-SUMMARY:Gingerbread Cookie Decorating Social
-DESCRIPTION:This is a cookie social and NOT a class\; children 4+ permitted with adult. Buy multiple seats at once and save\; select option that works best for you. The Learning Kitchen at Chocolates and Tomatoes Farm is providing painted cookie samples for viewing and inspiration\, holiday music for listening\, plus: 75-minutes of social time with (note that times vary by date): Gingerbread cookies in the shapes you selected at registration. You will select one of the following for the group you are registering: All Gingerbread Men Mix of Winter\, Christmas\, and Toys (for example snowflakes\, Christmas tree\, train\, and gingerbread man) Mix of Hanukkah and Winter (for example dreidel\, mitten\, gingerbread man) The number of cookies per person varies based on adult or child registration 10 cookies for each person registered as an adult 5 cookies for each person registered as a child (please register children 4-9 years as children) Cookie paints in multiple colors and paint brushes (up to 3 paint brushes per person) When you leave the social: Your cookies A container for bringing home your painted cookies Recipes for making your own gingerbread cookies and cookie paints In this 75 minute session\, you will enjoy time with friends and family while you paint gingerbread cookies and listen to holiday music. We will assign your seats to particular tables based on how you register. Please look for your group's name to find you seat. Your pre-selected cookies will be waiting for you! ALLERGEN/DIETARY NOTE: cookies contain gluten and eggs\; cookie paint contains milk. We will have hot tea\, hot chocolate\, and cold water available\, Feel free to bring nonalcoholic beverages with you. If you have any questions \, please contact us at CandTFarmInfo@gmail.com. Check out what other classes we have and what else is going on at the farm at : www.chocolatesandtomatoes.com
-URL:https://www.visitfrederick.org/event/gingerbread-cookie-decorating-social/26327/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventsantasfarmfest11418-20261205@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261214
-SUMMARY:Santa's Farm Fest
-DESCRIPTION:Holiday winter weekends at Green Meadows Petting Farm with Santa! Join us on the farm for a visit with our warm furry animals in our Animal Barn\, take pictures with Santa\, enjoy our vendors’ goodies in the heated Stables AND go on a free festive hayride. Visit and take free pictures with a live Elsa in our Frozen-themed snow globe (with Olaf too!) AND a live Grinch and sleigh. After you’ve enjoyed the farm activities & winter displays\, stay to enjoy the warmth of our fire rings while making memories. We will open December 5-6 and 12-13 from 10:00 am to 4:30pm\, last admission is 3pm. Cost is $18\, credit only\, ages 2 and older\, babies are free. No reservations taken or necessary\, purchase tickets at the gate or on our website. You and your family won’t want to miss this family friendly event…after all\, Christmas is better at our Farm! Visit our website at www.greenmeadowsevents.com for tickets and more info.
-URL:https://www.visitfrederick.org/event/santas-farm-fest/11418/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventachristmascarol20748-20261211@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-SUMMARY:A Christmas Carol
-DESCRIPTION:A Holiday Haunting. A Timeless Tale. A Universal Lesson. Celebrate the spirit of the season with A Christmas Carol \, presented by Maryland Ensemble Theatre. This beloved adaptation of Charles Dickens’ classic follows the journey of Ebenezer Scrooge as he encounters the ghosts of Christmas Past\, Present\, and Future. With heartfelt performances and magical staging\, this production captures the warmth\, wonder\, and enduring message of hope and compassion that make A Christmas Carol a must-see holiday tradition for audiences of all ages\, inspiring joy\, reflection\, laughter\, togetherness\, and cherished memories throughout the holiday season\, year after year. Learn more about this performance and the MET on their official website. This show is part of the Family Series\, providing affordable and inclusive programming for children and their families. The Weinberg Center\, located in the heart of Downtown Frederick\, MD\, offers a historic backdrop and timeless atmosphere for a memorable live entertainment experience.
-URL:https://www.visitfrederick.org/event/a-christmas-carol/20748/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventchristmasinthevalleyattheshrine26330-20261211@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261214
-SUMMARY:Christmas in the Valley at The Shrine
-DESCRIPTION:Step back into 1818 and experience a season of faith\, anticipation\, and Christmas preparations at St. Joseph’s School. Meet historical interpreters portraying the Sisters of Charity and students who lived\, worked\, and studied here. As they celebrate Our Lady of Guadalupe and prepare for Christmas\, discover how faith shaped their daily lives and brought meaning to this joyful season. Bring your family and share in the wonder of Christmas through the eyes of Mother Seton’s community.
-URL:https://www.visitfrederick.org/event/christmas-in-the-valley-at-the-shrine/26330/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventgentleyogaflow3aabeginneryogaclass25945-20261212@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261227
-SUMMARY:Gentle Yoga Flow: A Beginner Yoga Class
-DESCRIPTION:Join us for a calming\, beginner-friendly yoga class designed to help you unwind\, stretch\, and move with ease. This all-levels session is perfect for anyone looking to build flexibility\, reduce stress\, and explore mindful movement in a welcoming environment. With over ten years' experience\, Hannah Cherry offers supportive guidance for every body. All are welcome— no prior yoga experience needed. Please wear comfortable clothes. There are a limited amount of yoga mats available\, but patrons are welcome to bring their own.
-URL:https://www.visitfrederick.org/event/gentle-yoga-flow%3a-a-beginner-yoga-class/25945/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventhighlandsfortheholidays26339-20261212@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261221
 SUMMARY:Highlands for the Holidays
@@ -77,53 +32,62 @@ DESCRIPTION:Meet Highland Cows this Holiday Season! If you want to spread some h
 URL:https://www.visitfrederick.org/event/highlands-for-the-holidays/26339/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventbrunchbazaarattenthward3abrunchshopping26cocktails26445-20261213@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Brunch Bazaar at Tenth Ward: Brunch\, Shopping & Cocktails
-DESCRIPTION:Get your brunch fix and holiday shopping done all in one place at the Brunch Bazaar at Tenth Ward! Join us Sunday\, December 13\, 2026\, at Tenth Ward Distilling Company for a deliciously fun day of brunch bites\, unique gifts\, local goodies\, and all the breakfast-inspired bevvies your heart desires. Browse a variety of vendors offering one-of-a-kind finds while enjoying tasty brunch offerings and creative cocktails at Tenth Ward’s Cocktail Bar and Tasting Room. Hosted in collaboration with Sass Magazine\, this is the perfect excuse to sip\, shop\, snack\, and spend your Sunday with us! Bring your friends\, bring your shopping list\, and come hungry!
-URL:https://www.visitfrederick.org/event/brunch-bazaar-at-tenth-ward%3a-brunch-shopping-%26-cocktails/26445/
+UID:httpswwwvisitfrederickorgeventnativeseedswap26319-20261214@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Native Seed Swap
+DESCRIPTION:Join Master Gardeners\, Master Naturalists\, and Wildlife Habitat Advisors + more for a Native Seed Swap at Fountain Rock Park\, November 14th\, 9-Noon. Rain or Shine.
+URL:https://www.visitfrederick.org/event/native-seed-swap/26319/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261213@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Christmas on Carroll at True Standard Distilling
-DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experience our festive decor\, soak up the Christmas vibes\, and sip on our delicious Dangerous Summer holiday cocktails!
-URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
+UID:httpswwwvisitfrederickorgeventneedlefeltedholidaytreeworkshop26409-20261214@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Needle-Felted Holiday Tree Workshop
+DESCRIPTION:Looking for a fun\, creative\, and mess-free way to get into the holiday spirit? Join us for a relaxing\, hands-on crafting session where you’ll create your very own custom needle-felted holiday tree! Whether you’re a seasoned crafter or have never picked up a felting needle in your life\, this beginner-friendly workshop is designed to be easy\, social\, and stress-free. Grab a bite to eat\, enjoy a drink\, and craft at your own pace—most people finish their tree in under an hour! What’s Included: Everything you need to design and assemble your tree is provided\, including: Soft wool roving in a variety of festive colors to choose from Real wood pieces for the tree trunks Decorative stars for the top Yarn and a wide assortment of fun embellishments to make your tree unique Event Details: Cost: $20.00 per tree -Feeling ambitious? You’re welcome to purchase and make more than one!) Who Can Join: Ages 10 and up. Safety & Clean-Up: Needle felting is a very clean craft with virtually zero mess—and I provide all table coverings to keep the space spotless. While the process is very safe\, felting needles are sharp\, so we will cover a brief safety tip at the start to keep everyone's fingers poke-free! Spots Available: Limited to 30 participants to ensure plenty of space and one-on-one help.
+URL:https://www.visitfrederick.org/event/needle-felted-holiday-tree-workshop/26409/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventpopupartistsatthegiftgallery3amarkadler26372-20261213@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Pop-Up Artists at the Gift Gallery: Mark Adler
-DESCRIPTION:Shop small this season and support local artists! Meet artist Mark Adler\, who will be showcasing tiny paintings\, perfect for gift giving during the holidays. This pop–up event totally supports the artist! Sunday\, December 13 • 12–4 pm
-URL:https://www.visitfrederick.org/event/pop-up-artists-at-the-gift-gallery%3a-mark-adler/26372/
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsandboxbrewhouse23336-20261214@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Pour House Trivia at Sandbox Brewhouse
+DESCRIPTION:Monday nights presented by Pour House Trivia are so ON! Every Monday\, 7-close. Bring a friend\, grab a beer\, and be prepared to test your knowledge with your host\, Ian\, from Pour House Trivia.
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-sandbox-brewhouse/23336/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261213@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:The Crater Sisters' Christmas Special
-DESCRIPTION:When the entire cast and crew quit thirty minutes before her comeback special\, a diva is forced to reunite with the sister she’s not spoken to in three decades. A zany\, musical romp filled with ghosts\, wonder\, delusion\, and the magic of the holidays! Created in part by MET Ensemble Member\, Lori Boyd. THE CRATER SISTERS’ CHRISTMAS SPECIAL BY JOHN MOROGIELLO AND LORI BOYD DIRECTED BY LYNN SHAPR SPEARS MUSIC DIRECTED BY MELYNDA BURDETTE WINTROL CHOREOGRAPHED BY JULIE HERBER NOVEMBER 20 – DECEMBER 20
-URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261215@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261213@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
-DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bound to be the biggest extravaganza ever! The Unlimited Squirrels deck the halls and Elephant and Piggie come ready to celebrate! But will The Pigeon join in the festivities\, or will he run all the way to the North Pole in search of the greatest gift ever? Terrific tunes\, silly stories\, goofy gifts\, audience antics: it's all in this brand-new musical party that sleighs!
-URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
+UID:httpswwwvisitfrederickorgeventholidaylightswalkindowntownfrederick26425-20261215@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261218
+SUMMARY:Holiday Lights Walk in Downtown Frederick
+DESCRIPTION:Nothing says holiday magic like cocoa\, twinkling lights\, and time spent with family and friends! Join us for the Ultimate Neighborhood Holiday Stroll around Baker Park and along the creek as we admire Frederick’s dazzling holiday displays. Free to attend! Vote for your favorite decorated house! Registration is encouraged to save your spot. https://tinyurl.com/holidaylightswalk Let’s make some magical holiday memories together!
+URL:https://www.visitfrederick.org/event/holiday-lights-walk-in-downtown-frederick/26425/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventchristmaswithelvis25985-20261216@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Christmas With ELVIS
+DESCRIPTION:Dinner and Concert A Holiday edition of his ELVIS In Concert - Tribute\, featuring the King's greatest hits and his version of your favorite Christmas songs! Jeff Krick Jr. is one of America's most successful and endearing \\
+URL:https://www.visitfrederick.org/event/christmas-with-elvis/25985/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261216@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -131,8 +95,53 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261216@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Frederick City Parks & Rec: Senior Yoga
+DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
+URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventgamenight24976-20261216@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Game Night
+DESCRIPTION:Join us weekly and participate in a FREE poker tournament. Games start at 6:00pm and 8:00pm. Check out our large library of board games. Test your chess skill with a growing group of chess enthusiasts (all levels are welcome). Happy Hour Specials: $3 Beef Tacos\, $3 canned beer\, & $5 Margarita's
+URL:https://www.visitfrederick.org/event/game-night/24976/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventneedlefeltedfrostythesnowmancraftnight26456-20261216@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Needle Felted Frosty the Snowman Craft Night
+DESCRIPTION:Bring a lil toasty beverage of your choice\, or enjoy some hot chocolate\, and get your angst out while making a cute lil guy.
+URL:https://www.visitfrederick.org/event/needle-felted-frosty-the-snowman-craft-night/26456/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20261216@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventboardgamenight23706-20261217@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Board Game Night
+DESCRIPTION:Join us at the Sandbox for Board Game Night! Every Thursday evening at 6PM. Learn a new game from local board game enthusiast Michael Southers and stay to play! The games are provided\, and Michael’s easy going style makes games approachable to new players for the evening. First come\, first served. Alternatively\, feel free to come out with friends to play your own game to be around others with a shared interest.
+URL:https://www.visitfrederick.org/event/board-game-night/23706/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261217@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -140,8 +149,35 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261217@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcivilwarmascots26326-20261217@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Civil War Mascots
+DESCRIPTION:Join the Frederick County Civil War Roundtable as we host Brad Stone\, a long time volunteer for the Historic Ships of Baltimore and the National Museum of Civil War Medicine. Brad will be speaking on a unique topic\, Civil War mascots. Far beyond just dogs and cats\, mascots were a big part of the American Civil War and included a wide variety of four legged and feathered friends.
+URL:https://www.visitfrederick.org/event/civil-war-mascots/26326/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventgangstagrassholidayshow26107-20261217@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Gangstagrass Holiday Show
+DESCRIPTION:Gangstagrass brings the holiday spirit to life with their unique blend of music that celebrates diverse holiday traditions while fostering hope\, joy\, and community. This exciting performance is perfect for families\, offering a snarky and humorous twist on beloved holiday songs that will entertain both adults and kids alike. Alongside fan favorites like “Do Better” and “All for One\,” the band will perform tracks from their holiday album\, Sugarplums and Whiskey . Expect cheers when their song “Santa’s Favorite” answers the question\, “Why is the rich kid always Santa’s favorite?” Gangstagrass is redefining American music\, breaking down barriers between genres and celebrating the rich tapestry of their cultural roots. The band’s authentic fusion of Appalachian bluegrass and hip-hop creates a vibrant\, danceable sound that unites audiences from all walks of life. Learn more about this show and Gangstagrass on their official website. This show is part of the Weinberg Center’s LIVE! Series\, celebrating iconic music and exceptional musicianship. The Weinberg Center\, located in the heart of Downtown Frederick\, MD\, offers a historic backdrop and excellent acoustics for a memorable concert experience.
+URL:https://www.visitfrederick.org/event/gangstagrass-holiday-show/26107/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261217@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:The Crater Sisters' Christmas Special
@@ -150,7 +186,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261218@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -158,8 +194,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261218@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Frederick City Parks & Rec: Senior Yoga
+DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
+URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261218@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:The Crater Sisters' Christmas Special
@@ -168,7 +213,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261219@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -176,35 +221,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventcozyatbav26476-20261219@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Cozy at BAV
-DESCRIPTION:Every Saturday in December at 1 PM\, we’re welcoming some incredibly talented local artists to fill the tasting room with cozy winter tunes. Gather your friends\, grab a glass of your favorite BAV wine\, settle in\, and spend a little time enjoying the slower moments of the season. We can’t think of a better way to spend a winter Saturday! Reservations are recommended for indoor seating\, but if the festive mood strikes - we always take walk ins!!
-URL:https://www.visitfrederick.org/event/cozy-at-bav/26476/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventholidayghosttoursofhistoricfrederick26407-20261219@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Holiday Ghost Tours of Historic Frederick
-DESCRIPTION:Take a Remarkable Journey through Frederick’s Gruesome and Bloody Past. Nearly 300 Years of War\, Executions and Revenge. True Documented Stories of the “Paranormal” with \\
-URL:https://www.visitfrederick.org/event/holiday-ghost-tours-of-historic-frederick/26407/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventqueeraoke25888-20261219@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Queeraoke
-DESCRIPTION:Every Second Saturday come and sing your heart out in a safe space in Downtown Frederick! Queeraoke is a karaoke experience like you’ve never had before with your host Black-Eyed Suzy (they/them)\, rolling out games\, challenges\, and sing alongs to keep the vibes flowing. Enjoy the classy drinks from Tenth Ward\, our favorite ally business who knows Pride is 365 days in a year! Let’s support them as they support us in providing a safe space to gather in downtown Frederick. Visit Queeraoke.com to keep up with latest events!
-URL:https://www.visitfrederick.org/event/queeraoke/25888/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261219@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:The Crater Sisters' Christmas Special
@@ -213,7 +231,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261219@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -222,7 +240,7 @@ URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extr
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261220@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -231,7 +249,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261220@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Crater Sisters' Christmas Special
@@ -240,7 +258,7 @@ URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261220@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
@@ -248,8 +266,26 @@ DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bou
 URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsandboxbrewhouse23336-20261221@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Pour House Trivia at Sandbox Brewhouse
+DESCRIPTION:Monday nights presented by Pour House Trivia are so ON! Every Monday\, 7-close. Bring a friend\, grab a beer\, and be prepared to test your knowledge with your host\, Ian\, from Pour House Trivia.
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-sandbox-brewhouse/23336/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261222@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261223@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -257,8 +293,44 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261223@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Frederick City Parks & Rec: Senior Yoga
+DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
+URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventgamenight24976-20261223@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Game Night
+DESCRIPTION:Join us weekly and participate in a FREE poker tournament. Games start at 6:00pm and 8:00pm. Check out our large library of board games. Test your chess skill with a growing group of chess enthusiasts (all levels are welcome). Happy Hour Specials: $3 Beef Tacos\, $3 canned beer\, & $5 Margarita's
+URL:https://www.visitfrederick.org/event/game-night/24976/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20261223@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventboardgamenight23706-20261224@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Board Game Night
+DESCRIPTION:Join us at the Sandbox for Board Game Night! Every Thursday evening at 6PM. Learn a new game from local board game enthusiast Michael Southers and stay to play! The games are provided\, and Michael’s easy going style makes games approachable to new players for the evening. First come\, first served. Alternatively\, feel free to come out with friends to play your own game to be around others with a shared interest.
+URL:https://www.visitfrederick.org/event/board-game-night/23706/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261224@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -266,8 +338,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261224@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261225@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -275,8 +356,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261225@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Frederick City Parks & Rec: Senior Yoga
+DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
+URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261226@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -284,35 +374,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventcozyatbav26476-20261226@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Cozy at BAV
-DESCRIPTION:Every Saturday in December at 1 PM\, we’re welcoming some incredibly talented local artists to fill the tasting room with cozy winter tunes. Gather your friends\, grab a glass of your favorite BAV wine\, settle in\, and spend a little time enjoying the slower moments of the season. We can’t think of a better way to spend a winter Saturday! Reservations are recommended for indoor seating\, but if the festive mood strikes - we always take walk ins!!
-URL:https://www.visitfrederick.org/event/cozy-at-bav/26476/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventholidayghosttoursofhistoricfrederick26407-20261226@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Holiday Ghost Tours of Historic Frederick
-DESCRIPTION:Take a Remarkable Journey through Frederick’s Gruesome and Bloody Past. Nearly 300 Years of War\, Executions and Revenge. True Documented Stories of the “Paranormal” with \\
-URL:https://www.visitfrederick.org/event/holiday-ghost-tours-of-historic-frederick/26407/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventqueeraoke25888-20261226@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Queeraoke
-DESCRIPTION:Every Second Saturday come and sing your heart out in a safe space in Downtown Frederick! Queeraoke is a karaoke experience like you’ve never had before with your host Black-Eyed Suzy (they/them)\, rolling out games\, challenges\, and sing alongs to keep the vibes flowing. Enjoy the classy drinks from Tenth Ward\, our favorite ally business who knows Pride is 365 days in a year! Let’s support them as they support us in providing a safe space to gather in downtown Frederick. Visit Queeraoke.com to keep up with latest events!
-URL:https://www.visitfrederick.org/event/queeraoke/25888/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261227@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -320,8 +383,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261229@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261230@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -329,8 +401,44 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261230@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Frederick City Parks & Rec: Senior Yoga
+DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
+URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventgamenight24976-20261230@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Game Night
+DESCRIPTION:Join us weekly and participate in a FREE poker tournament. Games start at 6:00pm and 8:00pm. Check out our large library of board games. Test your chess skill with a growing group of chess enthusiasts (all levels are welcome). Happy Hour Specials: $3 Beef Tacos\, $3 canned beer\, & $5 Margarita's
+URL:https://www.visitfrederick.org/event/game-night/24976/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20261230@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventboardgamenight23706-20261231@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Board Game Night
+DESCRIPTION:Join us at the Sandbox for Board Game Night! Every Thursday evening at 6PM. Learn a new game from local board game enthusiast Michael Southers and stay to play! The games are provided\, and Michael’s easy going style makes games approachable to new players for the evening. First come\, first served. Alternatively\, feel free to come out with friends to play your own game to be around others with a shared interest.
+URL:https://www.visitfrederick.org/event/board-game-night/23706/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261231@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -338,8 +446,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261231@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:City of Frederick Parks & Rec: Senior Exercise
+DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
+URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270101@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -348,7 +465,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270102@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -356,17 +473,8 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventqueeraoke25888-20270102@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:Queeraoke
-DESCRIPTION:Every Second Saturday come and sing your heart out in a safe space in Downtown Frederick! Queeraoke is a karaoke experience like you’ve never had before with your host Black-Eyed Suzy (they/them)\, rolling out games\, challenges\, and sing alongs to keep the vibes flowing. Enjoy the classy drinks from Tenth Ward\, our favorite ally business who knows Pride is 365 days in a year! Let’s support them as they support us in providing a safe space to gather in downtown Frederick. Visit Queeraoke.com to keep up with latest events!
-URL:https://www.visitfrederick.org/event/queeraoke/25888/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270103@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -375,7 +483,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270106@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -383,8 +491,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270106@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270107@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -393,7 +510,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270108@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -402,7 +519,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270109@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -410,21 +527,453 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventqueeraoke25888-20270109@visitfrederick
-DTSTAMP:20261213T015717Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Queeraoke
-DESCRIPTION:Every Second Saturday come and sing your heart out in a safe space in Downtown Frederick! Queeraoke is a karaoke experience like you’ve never had before with your host Black-Eyed Suzy (they/them)\, rolling out games\, challenges\, and sing alongs to keep the vibes flowing. Enjoy the classy drinks from Tenth Ward\, our favorite ally business who knows Pride is 365 days in a year! Let’s support them as they support us in providing a safe space to gather in downtown Frederick. Visit Queeraoke.com to keep up with latest events!
-URL:https://www.visitfrederick.org/event/queeraoke/25888/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270110@visitfrederick
-DTSTAMP:20261213T015717Z
+DTSTAMP:20261214T014236Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Christmas on Carroll at True Standard Distilling
 DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experience our festive decor\, soak up the Christmas vibes\, and sip on our delicious Dangerous Summer holiday cocktails!
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270113@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270120@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270127@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270203@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270210@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270217@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270224@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270303@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270310@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270317@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270324@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270331@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270407@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270414@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270421@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270428@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270505@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270512@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270519@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270526@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270602@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270609@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270616@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270623@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270630@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270707@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270714@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270721@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270728@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270804@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270811@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270818@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270825@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270901@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270908@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270915@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270922@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270929@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271006@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271013@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271020@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271027@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271103@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271110@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271117@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271124@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271201@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271208@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271215@visitfrederick
+DTSTAMP:20261214T014236Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Songwriter's Workshop
+DESCRIPTION:Are you a musician looking for inspiration/feedback? Or\, maybe you’d just like the chance to perform your newest song! Oh boy\, have we got the event for you. Join us for another one of our free songwriting workshops presented by Braindead Live! with the opportunity to perform your song(s)! Workshop signups at 6:45PM. BYO instrument(s) and creativity! PS. Even if you are not interested in participating in the workshop\, this will be a fun\, free event where you\, as an audience member\, will have the opportunity to watch a musician’s creative journey from inception to performance!
+URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 END:VCALENDAR
