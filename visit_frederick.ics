@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Visit Frederick Events
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventmerry26brightholidaylightsexperience22605-20251128@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20251128
 DTEND;VALUE=DATE:20270104
 SUMMARY:Merry & Bright Holiday Lights Experience
@@ -14,8 +14,17 @@ DESCRIPTION:Hop aboard our iconic\, vintage London Double Decker bus for a Merry
 URL:https://www.visitfrederick.org/event/merry-%26-bright-holiday-lights-experience/22605/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventreelreflections26374-20261120@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261219
+SUMMARY:Reel Reflections
+DESCRIPTION:Step into the brand-new Heritage Center Theater for Reels of Reflection! Enjoy a screening of South & Saints\, a moving & humorous stage production\, complete with a bag of popcorn and an opportunity to stay afterward for engaging conversation and community connection.
+URL:https://www.visitfrederick.org/event/reel-reflections/26374/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgaverfarmschristmasseason26426-20261121@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261224
 SUMMARY:Gaver Farm's Christmas Season
@@ -23,44 +32,8 @@ DESCRIPTION:Christmas Tree Cutting: huge selection of gorgeous Douglas Fir\, Can
 URL:https://www.visitfrederick.org/event/gaver-farms-christmas-season/26426/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventhighlandsfortheholidays26339-20261212@visitfrederick
-DTSTAMP:20261214T014236Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261221
-SUMMARY:Highlands for the Holidays
-DESCRIPTION:Meet Highland Cows this Holiday Season! If you want to spread some holiday cheer with Highland cows\, this on farm experience is for you! This “pop up” style event is open to all ages for an hour on the farm filled with Highland cow brushing\, smores roasting\, cow craft making and farm themed photo ops! When? One hour time slots on each of the following dates: Saturday December 12th Sunday December 13th Saturday December 19th Sunday December 20th Cost? $20 per ticket (3yo and under are free but does not include their own craft or smores) Where? At the farm of course! You will get the exact address emailed to you when your ticket is purchased (Myersville\, Maryland 21773 - Frederick County\, MD) What’s included in the hour on the farm? One highland cow holiday ornament (two designs to pick from on event day) S’mores roasting (2 smores max per person please!) *weather pending Hands on time with Highland cows (brush\, feed and DIY photos) Posed photo op with calf at the holiday themed backdrop (DIY photos\, not a professional photo shoot) Cloud Splitter Coffee on site available for purchase (hot beverages not included in ticket price) More details and ticket reservations: www.blackrock-farm.com > event calendar > highlands for the holidays
-URL:https://www.visitfrederick.org/event/highlands-for-the-holidays/26339/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventnativeseedswap26319-20261214@visitfrederick
-DTSTAMP:20261214T014236Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Native Seed Swap
-DESCRIPTION:Join Master Gardeners\, Master Naturalists\, and Wildlife Habitat Advisors + more for a Native Seed Swap at Fountain Rock Park\, November 14th\, 9-Noon. Rain or Shine.
-URL:https://www.visitfrederick.org/event/native-seed-swap/26319/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventneedlefeltedholidaytreeworkshop26409-20261214@visitfrederick
-DTSTAMP:20261214T014236Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Needle-Felted Holiday Tree Workshop
-DESCRIPTION:Looking for a fun\, creative\, and mess-free way to get into the holiday spirit? Join us for a relaxing\, hands-on crafting session where you’ll create your very own custom needle-felted holiday tree! Whether you’re a seasoned crafter or have never picked up a felting needle in your life\, this beginner-friendly workshop is designed to be easy\, social\, and stress-free. Grab a bite to eat\, enjoy a drink\, and craft at your own pace—most people finish their tree in under an hour! What’s Included: Everything you need to design and assemble your tree is provided\, including: Soft wool roving in a variety of festive colors to choose from Real wood pieces for the tree trunks Decorative stars for the top Yarn and a wide assortment of fun embellishments to make your tree unique Event Details: Cost: $20.00 per tree -Feeling ambitious? You’re welcome to purchase and make more than one!) Who Can Join: Ages 10 and up. Safety & Clean-Up: Needle felting is a very clean craft with virtually zero mess—and I provide all table coverings to keep the space spotless. While the process is very safe\, felting needles are sharp\, so we will cover a brief safety tip at the start to keep everyone's fingers poke-free! Spots Available: Limited to 30 participants to ensure plenty of space and one-on-one help.
-URL:https://www.visitfrederick.org/event/needle-felted-holiday-tree-workshop/26409/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventpourhousetriviaatsandboxbrewhouse23336-20261214@visitfrederick
-DTSTAMP:20261214T014236Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Pour House Trivia at Sandbox Brewhouse
-DESCRIPTION:Monday nights presented by Pour House Trivia are so ON! Every Monday\, 7-close. Bring a friend\, grab a beer\, and be prepared to test your knowledge with your host\, Ian\, from Pour House Trivia.
-URL:https://www.visitfrederick.org/event/pour-house-trivia-at-sandbox-brewhouse/23336/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261215@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:City of Frederick Parks & Rec: Senior Exercise
@@ -69,7 +42,7 @@ URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-seni
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventholidaylightswalkindowntownfrederick26425-20261215@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261218
 SUMMARY:Holiday Lights Walk in Downtown Frederick
@@ -78,7 +51,7 @@ URL:https://www.visitfrederick.org/event/holiday-lights-walk-in-downtown-frederi
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmaswithelvis25985-20261216@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Christmas With ELVIS
@@ -87,7 +60,7 @@ URL:https://www.visitfrederick.org/event/christmas-with-elvis/25985/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261216@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -96,7 +69,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261216@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Frederick City Parks & Rec: Senior Yoga
@@ -105,7 +78,7 @@ URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgamenight24976-20261216@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Game Night
@@ -114,7 +87,7 @@ URL:https://www.visitfrederick.org/event/game-night/24976/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventneedlefeltedfrostythesnowmancraftnight26456-20261216@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Needle Felted Frosty the Snowman Craft Night
@@ -123,7 +96,7 @@ URL:https://www.visitfrederick.org/event/needle-felted-frosty-the-snowman-craft-
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20261216@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Songwriter's Workshop
@@ -132,7 +105,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventboardgamenight23706-20261217@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Board Game Night
@@ -141,7 +114,7 @@ URL:https://www.visitfrederick.org/event/board-game-night/23706/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261217@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -150,7 +123,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261217@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:City of Frederick Parks & Rec: Senior Exercise
@@ -159,7 +132,7 @@ URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-seni
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcivilwarmascots26326-20261217@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Civil War Mascots
@@ -168,7 +141,7 @@ URL:https://www.visitfrederick.org/event/civil-war-mascots/26326/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgangstagrassholidayshow26107-20261217@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Gangstagrass Holiday Show
@@ -176,8 +149,53 @@ DESCRIPTION:Gangstagrass brings the holiday spirit to life with their unique ble
 URL:https://www.visitfrederick.org/event/gangstagrass-holiday-show/26107/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventkaraokewithdjspyder26337-20261217@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Karaoke with DJ Spyder
+DESCRIPTION:Karaoke with DJ Spyder at Cellar Door. $10 burgers and $5 drafts all day long!
+URL:https://www.visitfrederick.org/event/karaoke-with-dj-spyder/26337/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventlocavorenightwithsprinklebelles26461-20261217@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Locavore Night with Sprinkle Belles
+DESCRIPTION:We believe what grows together\, goes together. Locavore brings local food and estate-grown wine to the same table\, with thoughtful pairings and collaborations that celebrate the flavors of our region. This December\, on the 3rd Thursday\, we're joined by our friends at Sprinkle Belles\, a local bakery. They're bringing four holiday cookies to pair with four of our estate-grown Maryland wines. Part of the fun of pairing is noticing how wine and dessert bring out different things in each other. Take a bite\, take a sip and let us know which pairing is your favorite. Please Note: Allergens will be present\, and no substitutions will be available for this event. Space is limited\, so reserve your spot and join us for a deliciously festive Locavore experience!
+URL:https://www.visitfrederick.org/event/locavore-night-with-sprinkle-belles/26461/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventmakinglunchonthesilkroad26328-20261217@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Making Lunch on the Silk Road
+DESCRIPTION:In this 2.15-hour hands-on class\, you will take a culinary journey through ancient flavors and ingredients to craft a soup\, main dish\, and dessert -- your own lunch on the Silk Road. Participants will Learn about and where to find key ingredients for creating \\
+URL:https://www.visitfrederick.org/event/making-lunch-on-the-silk-road/26328/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventmistletoemarket26424-20261217@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Mistletoe Market
+DESCRIPTION:Something merry is making its way to The Banyan! Shop local and discover unique holiday finds from our festive vendors while enjoying delicious food\, drinks\, and all the Christmas cheer. FREE ENTRY! Come for the shopping\, stay for the holiday magic… and maybe find someone to steal a kiss under the mistletoe!
+URL:https://www.visitfrederick.org/event/mistletoe-market/26424/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsteinhardtbrewingcompany18781-20261217@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Pour House Trivia at Steinhardt Brewing Company
+DESCRIPTION:Trivia hosted by Pour House Trivia. Every Thursday 7-9 PM
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-steinhardt-brewing-company/18781/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261217@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:The Crater Sisters' Christmas Special
@@ -185,8 +203,26 @@ DESCRIPTION:When the entire cast and crew quit thirty minutes before her comebac
 URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventbahhumbug3aachristmascarolmostlyimprovised21087-20261218@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261222
+SUMMARY:Bah Humbug: A Christmas Carol (Mostly) Improvised
+DESCRIPTION:A Hilarious\, Interactive Twist on the Dickens Classic It’s the Holiday Season\, and that can mean only one thing . . . it’s time to Choose Your Own Scrooge with Bah Humbug: A Christmas Carol (Mostly) Improvised ! Get ready to laugh out loud and join the fun with this wildly original\, family-friendly take on A Christmas Carol . This fully improvised performance by MidAtlantic Improv\, led by Michael Harris\, transforms audience suggestions into a one-of-a-kind holiday comedy where no two shows are ever the same! This year’s production features a fresh format and new characters\, ensuring surprises even for returning fans. Packed with spontaneous storytelling\, hilarious antics\, and spirited audience participation\, Bah Humbug is the perfect way to kick off the holiday season with joy\, laughter\, and a little festive mischief. If you love A Christmas Carol \, if you hate A Christmas Carol \, then Bah Humbug is for you! Learn more about this show and MidAtlantic Improv by visiting their official website.
+URL:https://www.visitfrederick.org/event/bah-humbug%3a-a-christmas-carol-(mostly)-improvised/21087/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventbottleshockliveinconcert26382-20261218@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Bottle Shock Live in Concert
+DESCRIPTION:You are invited! Join everyone for BOTTLE SHOCK on Friday 12.18.26. This epic band definitely brings the party! All the music you Love! Get ready for a fun night of live music at Rockwell Brewery with Bottle Shock on Friday\, December 18 from 7:30–10:30 PM. Bottle Shock brings a high-energy set packed with rock favorites people want to hear — the kind of songs that get the room moving\, the crowd singing along\, and the beer flowing. If you’re looking for a laid-back night out with great live music\, this is the one. Come out\, grab a pint\, bring some friends\, and settle in for a night of familiar rock tunes\, good people\, and a great brewery atmosphere. Whether you’re there to hang near the stage\, sing along\, or just kick back with a beer and enjoy the band\, Bottle Shock is bringing the soundtrack for a great Friday night at Rockwell. Get here early to grab a good spot\, order some food\, and make a night of it. Don’t miss out on this party! Grab your friends and get ready for an awesome night! Tickets are only $5. and 100% goes to support the band!! You are in store for a night of great music\, great people\, great food and drinks!
+URL:https://www.visitfrederick.org/event/bottle-shock-live-in-concert/26382/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261218@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -195,7 +231,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261218@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Frederick City Parks & Rec: Senior Yoga
@@ -203,8 +239,17 @@ DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long
 URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventgrinchamals25838-20261218@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:GRINCH-A-MALS
+DESCRIPTION:Winter is the time to celebrate friends and family. Let the nature center animals tell you about different holiday traditions around the world! There will be Grinch inspired crafts & games. (Price is for parent & child pair.)
+URL:https://www.visitfrederick.org/event/grinch-a-mals/25838/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261218@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:The Crater Sisters' Christmas Special
@@ -212,8 +257,53 @@ DESCRIPTION:When the entire cast and crew quit thirty minutes before her comebac
 URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventtheyaacshow24815-20261218@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:The YAAC Show
+DESCRIPTION:The YAAC Show is every other Friday. A LIVE talk show produced by the creative team at the Y Arts Center. Join us for an evening of inspiration\, entertainment\, and community connection—powered by the YMCA’s Arts and Humanities initiatives. Every other Friday at 6:30pm. $10 at the door. Free for YMCA Members. Check IG @y_arts_center for interview and musical guest information.
+URL:https://www.visitfrederick.org/event/the-yaac-show/24815/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventalleynights3auglysweaterparty26477-20261219@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Alley Nights: Ugly Sweater Party
+DESCRIPTION:Come one\, come all—and come looking as gloriously ugly as possible! Join us for our Ugly Sweater Party with prizes for the best (worst) sweaters\, live DJs from Benefactor Events from 10 PM–1 AM\, three bars open all night\, no cover\, and 21+ entry.
+URL:https://www.visitfrederick.org/event/alley-nights%3a-ugly-sweater-party/26477/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventbikedoctorfrederickholidaylightsride19812-20261219@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bike Doctor Frederick Holiday Lights Ride
+DESCRIPTION:Join us on Saturday\, December 19th at 6:00 PM at the Baker Park Bandshell for a fiercely festive ride around Downtown Frederick. Enjoy the decorated homes and show off your own ornamented whip. Riders are encouraged to festoon their bike with lights\, but the truly creative will go far beyond that. For the creatively dedicated among us\, there will be a contest for Best Dressed Bicycle - complete with prizes! The ride will be approximately 4 miles around Baker Park in Downtown Frederick at a very casual pace (~6 mph) and is suitable for riders of all ages. Helmets are required as is a minimum of a rear blinky light. The Holiday Lights Ride Route can be found here: ridewithgps.com/routes/49202890z
+URL:https://www.visitfrederick.org/event/bike-doctor-frederick-holiday-lights-ride/19812/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventbrunswickheritagemuseumholidayauction26450-20261219@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Brunswick Heritage Museum Holiday Auction
+DESCRIPTION:The Brunswick Heritage Museum and The Radical invite the community to a festive evening of local history\, holiday cheer\, and fundraising on Saturday\, December 19\, from 5 to 8 p.m.\, at the Brunswick Heritage Museum\, 40 W. Potomac Street\, Brunswick\, MD. Admission is free\, and all ages are welcome. Guests are invited to explore all three floors of the museum while participating in an in-person silent auction featuring treasures from Brunswick's past alongside goods\, experiences\, and offerings donated by local businesses. The evening will celebrate Brunswick's rich history while bringing the community together to help make new history. The Radical will provide festive beverages to complement the evening's holiday atmosphere. All profits from the event will directly benefit the Brunswick Heritage Museum\, supporting its work to preserve and share the history of Brunswick and the surrounding community.
+URL:https://www.visitfrederick.org/event/brunswick-heritage-museum-holiday-auction/26450/
+END:VEVENT
+BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventchestnutsroastingonanopenfire26439-20261219@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:Chestnuts Roasting on an Open Fire
+DESCRIPTION:Join the Frederick Symphony Orchestra for our annual program of Holiday favorites. Some highlights are music from The Polar Express\, Boccherini Minuet\, Festive Sounds of Hanukkah\, Sleigh Ride\, Holiday Pops sing-along\, and more Holiday favorites with soloist Jason Labrador. We hope to see you there!
+URL:https://www.visitfrederick.org/event/chestnuts-roasting-on-an-open-fire/26439/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261219@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -221,8 +311,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcozyatbav26476-20261219@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Cozy at BAV
+DESCRIPTION:Every Saturday in December at 1 PM\, we’re welcoming some incredibly talented local artists to fill the tasting room with cozy winter tunes. Gather your friends\, grab a glass of your favorite BAV wine\, settle in\, and spend a little time enjoying the slower moments of the season. We can’t think of a better way to spend a winter Saturday! Reservations are recommended for indoor seating\, but if the festive mood strikes - we always take walk ins!!
+URL:https://www.visitfrederick.org/event/cozy-at-bav/26476/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261219@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:The Crater Sisters' Christmas Special
@@ -230,17 +329,8 @@ DESCRIPTION:When the entire cast and crew quit thirty minutes before her comebac
 URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261219@visitfrederick
-DTSTAMP:20261214T014236Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
-DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bound to be the biggest extravaganza ever! The Unlimited Squirrels deck the halls and Elephant and Piggie come ready to celebrate! But will The Pigeon join in the festivities\, or will he run all the way to the North Pole in search of the greatest gift ever? Terrific tunes\, silly stories\, goofy gifts\, audience antics: it's all in this brand-new musical party that sleighs!
-URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261220@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -249,7 +339,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthecratersisterschristmasspecial25835-20261220@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Crater Sisters' Christmas Special
@@ -257,26 +347,8 @@ DESCRIPTION:When the entire cast and crew quit thirty minutes before her comebac
 URL:https://www.visitfrederick.org/event/the-crater-sisters-christmas-special/25835/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventthepigeongetsabigtimeholidayextravaganza25876-20261220@visitfrederick
-DTSTAMP:20261214T014236Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:The Pigeon Gets a Big Time Holiday Extravaganza!
-DESCRIPTION:When Mo Willems' characters get together for the holidays\, it's bound to be the biggest extravaganza ever! The Unlimited Squirrels deck the halls and Elephant and Piggie come ready to celebrate! But will The Pigeon join in the festivities\, or will he run all the way to the North Pole in search of the greatest gift ever? Terrific tunes\, silly stories\, goofy gifts\, audience antics: it's all in this brand-new musical party that sleighs!
-URL:https://www.visitfrederick.org/event/the-pigeon-gets-a-big-time-holiday-extravaganza!/25876/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventpourhousetriviaatsandboxbrewhouse23336-20261221@visitfrederick
-DTSTAMP:20261214T014236Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Pour House Trivia at Sandbox Brewhouse
-DESCRIPTION:Monday nights presented by Pour House Trivia are so ON! Every Monday\, 7-close. Bring a friend\, grab a beer\, and be prepared to test your knowledge with your host\, Ian\, from Pour House Trivia.
-URL:https://www.visitfrederick.org/event/pour-house-trivia-at-sandbox-brewhouse/23336/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261222@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:City of Frederick Parks & Rec: Senior Exercise
@@ -285,7 +357,7 @@ URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-seni
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261223@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -294,7 +366,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261223@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Frederick City Parks & Rec: Senior Yoga
@@ -303,7 +375,7 @@ URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgamenight24976-20261223@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Game Night
@@ -312,7 +384,7 @@ URL:https://www.visitfrederick.org/event/game-night/24976/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20261223@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Songwriter's Workshop
@@ -321,7 +393,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventboardgamenight23706-20261224@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Board Game Night
@@ -330,7 +402,7 @@ URL:https://www.visitfrederick.org/event/board-game-night/23706/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261224@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -339,7 +411,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261224@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:City of Frederick Parks & Rec: Senior Exercise
@@ -347,8 +419,17 @@ DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight e
 URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsteinhardtbrewingcompany18781-20261224@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Pour House Trivia at Steinhardt Brewing Company
+DESCRIPTION:Trivia hosted by Pour House Trivia. Every Thursday 7-9 PM
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-steinhardt-brewing-company/18781/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261225@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -357,7 +438,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261225@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Frederick City Parks & Rec: Senior Yoga
@@ -366,7 +447,7 @@ URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261226@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -374,8 +455,17 @@ DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experien
 URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventcozyatbav26476-20261226@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Cozy at BAV
+DESCRIPTION:Every Saturday in December at 1 PM\, we’re welcoming some incredibly talented local artists to fill the tasting room with cozy winter tunes. Gather your friends\, grab a glass of your favorite BAV wine\, settle in\, and spend a little time enjoying the slower moments of the season. We can’t think of a better way to spend a winter Saturday! Reservations are recommended for indoor seating\, but if the festive mood strikes - we always take walk ins!!
+URL:https://www.visitfrederick.org/event/cozy-at-bav/26476/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261227@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -384,7 +474,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261229@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:City of Frederick Parks & Rec: Senior Exercise
@@ -393,7 +483,7 @@ URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-seni
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261230@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -402,7 +492,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261230@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Frederick City Parks & Rec: Senior Yoga
@@ -411,7 +501,7 @@ URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgamenight24976-20261230@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Game Night
@@ -420,7 +510,7 @@ URL:https://www.visitfrederick.org/event/game-night/24976/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20261230@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Songwriter's Workshop
@@ -429,7 +519,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventboardgamenight23706-20261231@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Board Game Night
@@ -438,7 +528,7 @@ URL:https://www.visitfrederick.org/event/board-game-night/23706/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261231@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -447,7 +537,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261231@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:City of Frederick Parks & Rec: Senior Exercise
@@ -455,8 +545,17 @@ DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight e
 URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
 END:VEVENT
 BEGIN:VEVENT
+UID:httpswwwvisitfrederickorgeventpourhousetriviaatsteinhardtbrewingcompany18781-20261231@visitfrederick
+DTSTAMP:20261215T073020Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Pour House Trivia at Steinhardt Brewing Company
+DESCRIPTION:Trivia hosted by Pour House Trivia. Every Thursday 7-9 PM
+URL:https://www.visitfrederick.org/event/pour-house-trivia-at-steinhardt-brewing-company/18781/
+END:VEVENT
+BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270101@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -465,7 +564,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270102@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -474,7 +573,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270103@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -483,7 +582,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270106@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -492,7 +591,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270106@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Songwriter's Workshop
@@ -501,7 +600,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270107@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -510,7 +609,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270108@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -519,7 +618,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270109@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -528,7 +627,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270110@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -537,7 +636,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270113@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Songwriter's Workshop
@@ -546,7 +645,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270120@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Songwriter's Workshop
@@ -555,7 +654,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270127@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Songwriter's Workshop
@@ -564,7 +663,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270203@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Songwriter's Workshop
@@ -573,7 +672,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270210@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Songwriter's Workshop
@@ -582,7 +681,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270217@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Songwriter's Workshop
@@ -591,7 +690,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270224@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Songwriter's Workshop
@@ -600,7 +699,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270303@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Songwriter's Workshop
@@ -609,7 +708,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270310@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Songwriter's Workshop
@@ -618,7 +717,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270317@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Songwriter's Workshop
@@ -627,7 +726,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270324@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Songwriter's Workshop
@@ -636,7 +735,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270331@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Songwriter's Workshop
@@ -645,7 +744,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270407@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Songwriter's Workshop
@@ -654,7 +753,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270414@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Songwriter's Workshop
@@ -663,7 +762,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270421@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Songwriter's Workshop
@@ -672,7 +771,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270428@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Songwriter's Workshop
@@ -681,7 +780,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270505@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Songwriter's Workshop
@@ -690,7 +789,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270512@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Songwriter's Workshop
@@ -699,7 +798,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270519@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:Songwriter's Workshop
@@ -708,7 +807,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270526@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Songwriter's Workshop
@@ -717,7 +816,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270602@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Songwriter's Workshop
@@ -726,7 +825,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270609@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Songwriter's Workshop
@@ -735,7 +834,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270616@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Songwriter's Workshop
@@ -744,7 +843,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270623@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270624
 SUMMARY:Songwriter's Workshop
@@ -753,7 +852,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270630@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Songwriter's Workshop
@@ -762,7 +861,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270707@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270708
 SUMMARY:Songwriter's Workshop
@@ -771,7 +870,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270714@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
 SUMMARY:Songwriter's Workshop
@@ -780,7 +879,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270721@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:Songwriter's Workshop
@@ -789,7 +888,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270728@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Songwriter's Workshop
@@ -798,7 +897,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270804@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270805
 SUMMARY:Songwriter's Workshop
@@ -807,7 +906,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270811@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270811
 DTEND;VALUE=DATE:20270812
 SUMMARY:Songwriter's Workshop
@@ -816,7 +915,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270818@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Songwriter's Workshop
@@ -825,7 +924,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270825@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Songwriter's Workshop
@@ -834,7 +933,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270901@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Songwriter's Workshop
@@ -843,7 +942,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270908@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270909
 SUMMARY:Songwriter's Workshop
@@ -852,7 +951,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270915@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:Songwriter's Workshop
@@ -861,7 +960,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270922@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Songwriter's Workshop
@@ -870,7 +969,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20270929@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:Songwriter's Workshop
@@ -879,7 +978,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271006@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Songwriter's Workshop
@@ -888,7 +987,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271013@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271013
 DTEND;VALUE=DATE:20271014
 SUMMARY:Songwriter's Workshop
@@ -897,7 +996,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271020@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
 SUMMARY:Songwriter's Workshop
@@ -906,7 +1005,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271027@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Songwriter's Workshop
@@ -915,7 +1014,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271103@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271103
 DTEND;VALUE=DATE:20271104
 SUMMARY:Songwriter's Workshop
@@ -924,7 +1023,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271110@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271111
 SUMMARY:Songwriter's Workshop
@@ -933,7 +1032,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271117@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
 SUMMARY:Songwriter's Workshop
@@ -942,7 +1041,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271124@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
 SUMMARY:Songwriter's Workshop
@@ -951,7 +1050,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271201@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Songwriter's Workshop
@@ -960,7 +1059,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271208@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271208
 DTEND;VALUE=DATE:20271209
 SUMMARY:Songwriter's Workshop
@@ -969,7 +1068,7 @@ URL:https://www.visitfrederick.org/event/songwriters-workshop/26209/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventsongwritersworkshop26209-20271215@visitfrederick
-DTSTAMP:20261214T014236Z
+DTSTAMP:20261215T073020Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
 SUMMARY:Songwriter's Workshop
