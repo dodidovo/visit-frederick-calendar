@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Visit Frederick Events
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventmerry26brightholidaylightsexperience22605-20251128@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20251128
 DTEND;VALUE=DATE:20270104
 SUMMARY:Merry & Bright Holiday Lights Experience
@@ -15,7 +15,7 @@ URL:https://www.visitfrederick.org/event/merry-%26-bright-holiday-lights-experie
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgentleyogaflow3aabeginneryogaclass25945-20261212@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261227
 SUMMARY:Gentle Yoga Flow: A Beginner Yoga Class
@@ -23,62 +23,8 @@ DESCRIPTION:Join us for a calming\, beginner-friendly yoga class designed to hel
 URL:https://www.visitfrederick.org/event/gentle-yoga-flow%3a-a-beginner-yoga-class/25945/
 END:VEVENT
 BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventboardgamenight23706-20261224@visitfrederick
-DTSTAMP:20261224T171008Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Board Game Night
-DESCRIPTION:Join us at the Sandbox for Board Game Night! Every Thursday evening at 6PM. Learn a new game from local board game enthusiast Michael Southers and stay to play! The games are provided\, and Michael’s easy going style makes games approachable to new players for the evening. First come\, first served. Alternatively\, feel free to come out with friends to play your own game to be around others with a shared interest.
-URL:https://www.visitfrederick.org/event/board-game-night/23706/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261224@visitfrederick
-DTSTAMP:20261224T171008Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Christmas on Carroll at True Standard Distilling
-DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experience our festive decor\, soak up the Christmas vibes\, and sip on our delicious Dangerous Summer holiday cocktails!
-URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261224@visitfrederick
-DTSTAMP:20261224T171008Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:City of Frederick Parks & Rec: Senior Exercise
-DESCRIPTION:A full body class! Utilizing bands\, light weights and body weight exercises you will get a full body workout. Cardio and stretching are incorporated into this class to give you a well-rounded workout.
-URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-senior-exercise/24651/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventpourhousetriviaatsteinhardtbrewingcompany18781-20261224@visitfrederick
-DTSTAMP:20261224T171008Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Pour House Trivia at Steinhardt Brewing Company
-DESCRIPTION:Trivia hosted by Pour House Trivia. Every Thursday 7-9 PM
-URL:https://www.visitfrederick.org/event/pour-house-trivia-at-steinhardt-brewing-company/18781/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261225@visitfrederick
-DTSTAMP:20261224T171008Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Christmas on Carroll at True Standard Distilling
-DESCRIPTION:The holiday magic is here at True Standard Distilling! Come experience our festive decor\, soak up the Christmas vibes\, and sip on our delicious Dangerous Summer holiday cocktails!
-URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-distilling/24355/
-END:VEVENT
-BEGIN:VEVENT
-UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261225@visitfrederick
-DTSTAMP:20261224T171008Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Frederick City Parks & Rec: Senior Yoga
-DESCRIPTION:A yoga class focused on stretching the body. Slow movements and long holds are emphasized in this class. Modifications are provided and welcome during your practice. All ages are welcome.
-URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-yoga/24650/
-END:VEVENT
-BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261226@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -87,7 +33,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcozyatbav26476-20261226@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Cozy at BAV
@@ -96,7 +42,7 @@ URL:https://www.visitfrederick.org/event/cozy-at-bav/26476/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventholidayghosttoursofhistoricfrederick26407-20261226@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Holiday Ghost Tours of Historic Frederick
@@ -105,7 +51,7 @@ URL:https://www.visitfrederick.org/event/holiday-ghost-tours-of-historic-frederi
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventjinglesforacure26478-20261226@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Jingles for a Cure
@@ -114,7 +60,7 @@ URL:https://www.visitfrederick.org/event/jingles-for-a-cure/26478/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261227@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -123,7 +69,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcandlelighttourofhistorichousesofworship8944-20261228@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Candlelight Tour of Historic Houses of Worship
@@ -132,7 +78,7 @@ URL:https://www.visitfrederick.org/event/candlelight-tour-of-historic-houses-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261229@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:City of Frederick Parks & Rec: Senior Exercise
@@ -141,7 +87,7 @@ URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-seni
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261230@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -150,7 +96,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfrederickcityparks26rec3asenioryoga24650-20261230@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Frederick City Parks & Rec: Senior Yoga
@@ -159,7 +105,7 @@ URL:https://www.visitfrederick.org/event/frederick-city-parks-%26-rec%3a-senior-
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventgamenight24976-20261230@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Game Night
@@ -168,7 +114,7 @@ URL:https://www.visitfrederick.org/event/game-night/24976/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgevent15thannualkeydroponcarrollcreek9318-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:15th Annual Key Drop on Carroll Creek
@@ -177,7 +123,7 @@ URL:https://www.visitfrederick.org/event/15th-annual-key-drop-on-carroll-creek/9
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventboardgamenight23706-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Board Game Night
@@ -186,7 +132,7 @@ URL:https://www.visitfrederick.org/event/board-game-night/23706/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -195,7 +141,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcityoffrederickparks26rec3aseniorexercise24651-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:City of Frederick Parks & Rec: Senior Exercise
@@ -204,7 +150,7 @@ URL:https://www.visitfrederick.org/event/city-of-frederick-parks-%26-rec%3a-seni
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfamilypotterypaintnight3anewyeare28099seve26482-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Family Pottery Paint Night: New Year’s Eve
@@ -213,7 +159,7 @@ URL:https://www.visitfrederick.org/event/family-pottery-paint-night%3a-new-year%
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventnewyearsevepartyatbentztown26480-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve Party at Bentztown
@@ -222,7 +168,7 @@ URL:https://www.visitfrederick.org/event/new-years-eve-party-at-bentztown/26480/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventnewyearseveatbrewersalley22763-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve at Brewer's Alley
@@ -231,7 +177,7 @@ URL:https://www.visitfrederick.org/event/new-years-eve-at-brewers-alley/22763/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventnewyearsevewithglamourkitty26175-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve with Glamour Kitty
@@ -240,7 +186,7 @@ URL:https://www.visitfrederick.org/event/new-years-eve-with-glamour-kitty/26175/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventnewyearsevemasqueradepartyatsteinhardt26513-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Years Eve Masquerade Party at Steinhardt
@@ -249,7 +195,7 @@ URL:https://www.visitfrederick.org/event/new-years-eve-masquerade-party-at-stein
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventpourhousetriviaatsteinhardtbrewingcompany18781-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Pour House Trivia at Steinhardt Brewing Company
@@ -258,7 +204,7 @@ URL:https://www.visitfrederick.org/event/pour-house-trivia-at-steinhardt-brewing
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthegreatnewyearsevesoirc3a9e26338-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The Great New Year's Eve Soirée
@@ -267,7 +213,7 @@ URL:https://www.visitfrederick.org/event/the-great-new-years-eve-soir%c3%a9e/263
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthegreatnewyearsevesoirc3a9e26479-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The Great New Year's Eve Soirée
@@ -276,7 +222,7 @@ URL:https://www.visitfrederick.org/event/the-great-new-years-eve-soir%c3%a9e/264
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventthemidnightmasqueradeatthebanyan26481-20261231@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The Midnight Masquerade at The Banyan
@@ -285,7 +231,7 @@ URL:https://www.visitfrederick.org/event/the-midnight-masquerade-at-the-banyan/2
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270101@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -294,7 +240,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventfirstfridaywinterbluesdancenewyearsday26502-20270101@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:First Friday Winter Blues Dance - New Years Day
@@ -303,7 +249,7 @@ URL:https://www.visitfrederick.org/event/first-friday-winter-blues-dance-new-yea
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventnewyearpajamaparty26519-20270101@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270103
 SUMMARY:New Year Pajama Party
@@ -312,7 +258,7 @@ URL:https://www.visitfrederick.org/event/new-year-pajama-party/26519/
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventartmattersartisttalk3aemilyshepardsonandmembersofthefcaa22411-20270102@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Art Matters Artist Talk: Emily Shepardson and members of the FCAA
@@ -321,7 +267,7 @@ URL:https://www.visitfrederick.org/event/art-matters-artist-talk%3a-emily-shepar
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270102@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -330,7 +276,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventcreativeoutlet3ajanuaryfirstsaturday17195-20270102@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Creative Outlet: January First Saturday
@@ -339,7 +285,7 @@ URL:https://www.visitfrederick.org/event/creative-outlet%3a-january-first-saturd
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventexhibitionopenings3ameettheartistsemilyshepardsonandfcaa22244-20270102@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Exhibition Openings: Meet the Artists! Emily Shepardson and FCAA
@@ -348,7 +294,7 @@ URL:https://www.visitfrederick.org/event/exhibition-openings%3a-meet-the-artists
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270103@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -357,7 +303,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventnewyearreleaseandrenewalworkshopwithkathrynbovino26431-20270103@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:New Year Release and Renewal Workshop with Kathryn Bovino
@@ -366,7 +312,7 @@ URL:https://www.visitfrederick.org/event/new-year-release-and-renewal-workshop-w
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventpopupartistsatthegiftgallery3ahannahkilburg26300-20270103@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Pop-Up Artists at the Gift Gallery: Hannah Kilburg
@@ -375,7 +321,7 @@ URL:https://www.visitfrederick.org/event/pop-up-artists-at-the-gift-gallery%3a-h
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270106@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -384,7 +330,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270107@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -393,7 +339,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270108@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -402,7 +348,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270109@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Christmas on Carroll at True Standard Distilling
@@ -411,7 +357,7 @@ URL:https://www.visitfrederick.org/event/christmas-on-carroll-at-true-standard-d
 END:VEVENT
 BEGIN:VEVENT
 UID:httpswwwvisitfrederickorgeventchristmasoncarrollattruestandarddistilling24355-20270110@visitfrederick
-DTSTAMP:20261224T171008Z
+DTSTAMP:20261226T161135Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Christmas on Carroll at True Standard Distilling
